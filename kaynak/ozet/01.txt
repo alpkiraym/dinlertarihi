@@ -1,0 +1,94 @@
+# Giriş: Din ve Dinlerin Tasnifi
+## Milel ve Nihal
+: Milel ve nihal = İslami literatürde dinler ve mezhepler tarihiyle ilgili eserlerin ortak adı.
+| Kavram | Anlamı | Kapsamı
+| Milel (millet) | Din ve şeriat; dinin toplumsal ve kurumsal boyutu | Genel olarak dinler
+| Nihal (nihle) | Din, diyanet; dava, iddia; zümre, mezhep | Aynı dinin içindeki farklı düşünce şekilleri, mezhepler
+- Milel genel olarak dinleri, nihal ise aynı dinin içindeki farklı düşünce şekillerini, mezhepleri ifade eder.
+- Şehristânî insanları "erbâbü'd-diyânât ve'l-milel" (vahiy veya kitap kaynaklı) ve "ehlü'l-ehvâ ve'n-nihal" (beşer kaynaklı) diye ikiye ayırır; Sâbiîleri, filozofları, putperestleri ve Hint dinlerini ikinci gruba koyar.
+- Milel ve nihal adını taşıyan ve günümüze ulaşan ilk eser Nâşi el-Ekber'in Kitâbü Usûli'n-nihal'idir; bu adı taşıyan bilinen ilk kitap ise Abdülkāhir el-Bağdâdî'nindir.
+- Şehristânî'nin eseri tarafsız ve tasvirî yöntemi, ansiklopedik içeriği sebebiyle meşhur olmuştur; 73 fırka sayısına bağlı kalması eleştirilmiştir.
+## Dinler Tarihi Bilimi
+: Dinler tarihi = Günümüzde mensubu bulunan veya bulunmayan bütün dinlerin tarihini, inanç, ibadet ve ahlak sistemlerini ve dinî kurumlarını tarafsız olarak ele alıp inceleyen bilim dalı.
+| Bilim dalı | Konusu
+| Dinler tarihi | Bütün dinlerin tarihini, inanç, ibadet ve ahlak sistemlerini ve kurumlarını tarafsız olarak inceler
+| Din fenomenolojisi | Çeşitli dinlerin kutsal eylemlerini, kutsal mekân ve zamanlarını, kutsal nesnelerini ve kutsal şahıslarını konu edinir
+| Din sosyolojisi | Din ile toplum arasındaki ilişkileri ve bu ilişkilerden doğan olguları, dinî grupları inceler
+| Din psikolojisi | Dinin fert üzerindeki etkilerini; fertlerin dinden kaynaklanan tecrübe, his, ideal ve beklentilerini inceler
+| Din felsefesi | Başta Tanrı inancı olmak üzere dinî inanç ve hükümlerin mantığını ve geçerliliğini ortaya koymaya çalışır
+- Dinler tarihinin temel metodu tarihî karşılaştırmalı metottur; bu yüzden "Karşılaştırmalı Dinler Tarihi" de denir.
+- Din bilimleri: dinler tarihi, din fenomenolojisi, din sosyolojisi, din psikolojisi, din felsefesi.
+- Türkiye'deki ilk dinler tarihi çalışması Şemseddin Sâmi'nin Esâtîr'idir (1878).
+## Dinin Tanımı ve Anlamı
+| Dil | Kelime | Anlamı
+| Arapça | Din | Ceza, itaat, üstün gelme, âdet, şeriat
+| İbranice | Dat | Kanun
+| Sanskritçe | Dharma (sanatana dharma) | Ebedî hakikat
+| Pali | Dhamma | Budist kutsal metinlerinde din
+| Latince kökenli Batı dilleri | Religion (religio) | Saygı
+- Din kelimesi Arapça deyn kökündendir; Kur'an'da doksan iki yerde geçer, âyetlerin yaklaşık yarısı Mekkî yarısı Medenîdir.
+- İlk Mekkî âyetlerde din "yevmü'd-dîn" (hesap günü) şeklinde geçer; Mekke döneminin ikinci yarısında vurgu tevhid ve teslimiyete kayar.
+- Dinin karşılıkları: İbranice dat (kanun), Sanskritçe dharma (ebedî hakikat), Pali dhamma, Latince religio (saygı).
+- İslam âlimlerine göre din akıl sahiplerini hür iradeleriyle en iyiye sevk eden ilahi kanundur; Batılı tanımda dinin zihnî, hissî, taabbüdî ve içtimaî unsurları vardır.
+## Diğer Dinleri Öğrenmenin Önemi
+: İsrâiliyyât = İslam inancına zaman içinde Yahudi kültüründen karışan haber ve hurafeler; kaynağı olarak Vehb b. Münebbih ve Ka'bü'l-Ahbâr gösterilir.
+: Mesîhiyyât = İslam inancına zaman içinde Hristiyan kültüründen karışan haber ve hurafeler; kaynağı olarak Temîm ed-Dârî ve İbn Cüreyc gösterilir.
+- Diğer dinleri bilmek: genel kültür, sağlıklı iletişim ve diyalog, misyonerliğe karşı tedbir, İslam'ı daha iyi anlatma, hurafeleri (İsrâiliyyât, Mesîhiyyât) tespit, eksikleri görme, İslam'ı günümüze göre yorumlama ve din hizmetlerinin verimi açısından önemlidir.
+- Hz. Ömer'in câhiliye âdetlerini bilmeyenin İslam'a zarar vereceği endişesi ve Kanûnî'nin Süleymaniye imamına dinler tarihi bilme şartı koyması bu önemin tarihî örnekleridir.
+## Dinin Kaynağı
+| Düşünür | Dinin kaynağı hakkındaki görüşü
+| Herbert Spencer | Ölü ruhlarına inanç, en eski doğaüstü inançların temelidir; evrimde ilk merhale atalara tapınmadır.
+| Edward Burnett Tylor | Dinî inancın ilk şekli ruhlara inançtır (animizm). 1861'de yayımladığı *Primitive Culture* adlı kitabında dinin başlangıcını animizme dayandırmıştır: maddi şeylerden ayrı olarak bir de onlara şekil veren ruhlar vardır.
+| Robert R. Marett (Tylor'un öğrencisi) | İlkel insan ayrı ayrı varlıklara şahsiyet kazandırmadan önce bütün âleme yayılan, hayat veren tek bir güç düşünmüş olmalıdır. Dinin kaynağı, kendini alışılmamış nesne ve olaylarda gösteren, olağanüstü etkilere sebep olan, ancak şahsiyeti bulunmayan umumi dinamik güçte aranmalıdır. Dinde mantık ve düşünce yoktu, din heyecansal bir durumdu.
+| James Frazer | Dinin kökeni büyüdür. İnsan büyü hareketleriyle diğer varlıkları kontrol altına almaya çalışmış, bunlar etkisiz kalınca dine dönmüştür. Ona göre din insan için bir yanılsamaydı.
+| William Robertson Smith | Dinin kökeni totemizme dayanır; totemci görüşün en hararetli savunucusudur.
+| Sigmund Freud | Dinin kaynağının totemciliğe dayandırılması konusunda en yaygın nazariye ona aittir.
+| Emile Durkheim | Dinin temel fikri kutsallıktır, bu da sosyal yaptırıma dayanır; dinin başlangıcı totemizmdir.
+| Henri Bergson | Akıl sahibi insanların dini nasıl benimsediğini açıklamak için onu açgözlü papazlara ve onlarla iş birliği hâlindeki toplumsal sınıflara dayandırmışlardır.
+- Dinin kaynağı hakkındaki görüşler evrimci ve vahiy temelli olmak üzere ikiye ayrılır.
+- Animizm Tylor'a, büyü Frazer'e, totemizm Smith, Freud ve Durkheim'a, atalara tapınma Spencer'a, kişiliksiz dinamik güç (mana) Marett'e aittir.
+- Wilhelm Schmidt ve Max Müller vahiy temelli görüşü temsil eder; ilkel monoteizm tezine göre insanın en eski inancı tek Tanrı inancıdır.
+- İslam'a göre din kaynak açısından Allah'a, tebliğ açısından peygambere, uygulama açısından ümmete nispet edilir.
+## Dinle İlgili Temel Terimler
+: Mana = Melanezya dilinde tabiatüstü gizli bir gücü, saklı bir enerji kaynağını ifade eden kelime.
+: Animizm = Doğada insan ruhuna benzer ruhların bulunduğunu kabul eden dinî düşünce.
+: Fetiş = Manaya sahip olduğuna ve taşıyanlara güç verdiğine inanılan tuhaf şekilli kaba nesneler, muskalar, maskotlar; büyü ve tılsım amaçlı kullanılır.
+: Totem = Kelime olarak işaret, alamet anlamına gelir; genellikle ilkel kabile üyelerinin kendilerine akraba saydıkları, kabilenin atası sayılan, öldürülmesi ve eti yenmesi yasak olan hayvana verilen ad.
+: Natürizm (doğacılık) = Fiziksel evrende görülen, karşılaşılan olguların tanrılaştırılması.
+: Kutsal = Kendisinde özel güçler bulunduğuna inanılan, hayranlık ve korku uyandıran, niteliği tam olarak anlaşılmayan, kendini bazı nesnelerde, ayinlerde ve ritüellerde gösteren güç.
+: Tabu = Dokunulması tehlikeli, yasak ve haram olan şey; örneğin totem hayvanı bir tabudur.
+: Sembol = Bir imajın, bir deneyimin, bir olgunun ya da nesnenin temsili.
+: Şaman = İlkel kabilelerde kendinden geçerek ruhlar âlemine aracılık yapmaya yetenekli sayılan kişi; Müslüman olmayan Türk kabilelerinde kam adı verilir.
+: Şamanizm = Şaman geleneğine sahip inançlar.
+: Ayin = Bir dinin pratiği ile ilgili, özel yer ve belirli zamanlarda uygulanan kurallar ve törenler bütünü.
+: Büyü = Şeytan, cin gibi doğaüstü, görünmeyen gizli güçleri denetim altına almak, kötülüklerinden korunmak veya onların yardımını sağlayarak belli bir amaca ulaşmak için uygulanan işlem ve eylem.
+: Mitos = Eski zamanda olup bitmiş ya da gerçekten olduğuna inanılan kutsal öykü; destan, halk öyküsü, fabl ve masaldan farklıdır.
+- Mana: tabiatüstü gizli güç; animizm: doğada ruhların bulunduğu inancı; totem: kabilenin atası sayılan, öldürülmesi ve eti yenmesi yasak hayvan; tabu: dokunulması yasak şey.
+- Mitos türleri: köken, kült, prestij ve kıyamet mitosları.
+- Müslüman olmayan Türk kabilelerinde şamana kam denir.
+## Dinler, Mezhepler ve Kültler
+: Kült = Genel olarak belirli bir varlık ya da obje ile ilgili inanç ve ibadet anlayışları; özel anlamda ezoterizmi ve komün toplum (cemaat) anlayışını temel edinen, içe dönük ve gizemci akımlar.
+- Mezhepler itikadi, fıkhi ve siyasi olmak üzere üç kategoride incelenebilir; ortodoksi-heterodoksi ayrımı bir dinin içindeki farklılaşmayı ifade eder.
+- Kült, ezoterizm ve komün cemaat anlayışına dayanan içe dönük, gizemci akımdır; Neo-Gnostik gruplar ve satanizm örnek gösterilir.
+## Dinlerin İsimleri ve Tasnifi
+: Millî dinler = Genellikle bir kurucusundan söz edilmeyen, sadece bir millete mahsus olan geleneksel yapıdaki dinler.
+| Tasnifi yapan / ölçüt | Tasnif
+| Joachim Wach | Kurucusu olan dinler – geleneksel dinler
+| Annemarie Schimmel | İlkel dinler – millî dinler – dünya dinleri
+| Ulûhiyyetin farkında olma ve ona cevap tarzı | Sakramental – profetik – mistik dinler
+| Coğrafya | Ortadoğu (Sâmî) grubu – Hint grubu – Çin-Japon grubu
+| Yaşayan dinler esas alınarak | İlkel kabile dinleri – millî dinler – ilahi dinler
+- Adı kurucusu (Allah) tarafından konulup kutsal kitabında geçen tek din İslam'dır.
+- Wach: kurucusu olan – geleneksel; Schimmel: ilkel – millî – dünya dinleri.
+- Sakramental – profetik – mistik tasnifinde Budizm mistik; Yahudilik, İslam ve Konfüçyüsçülük profetik; çok tanrılı ve ilkel dinler ile halk Hinduizmi sakramentaldir.
+- Coğrafi tasnif: Sâmî grubu (Yahudilik, Hristiyanlık, İslam), Hint grubu (Hinduizm, Budizm, Caynizm), Çin-Japon grubu (Konfüçyüsçülük, Taoizm, Şintoizm).
+- Yaşayan dinler esas alındığında: ilkel kabile dinleri, millî dinler, ilahi dinler.
+## İlkel Kabile Dinleri
+| Topluluk | Yaşadığı yer | Dikkat çeken özelliği
+| Dinka | Güney Sudan | —
+| Ainu | Japonya'nın kuzeyindeki adalar | Ahirete ve büyük hesap gününe (mahkeme-i kübrâ) inanırlar
+| Maori | Güney Pasifik Okyanusu adaları (Yeni Zelanda yerlileri) | Misafirin önüne bıçak konur; sapını kendine çeviren düşmanlık, karşıya çeviren dostluk niyetini gösterir; dostlar burun buruna "hongi" selamı verir
+| Ga | Gana'nın başkenti yakınları | —
+| Nambalar | Güneybatı Pasifik'te Malekula adaları | Adlarını avret yerini örten püsküle (namba) borçludurlar; zinayı haram sayar, sünnet olurlar
+- İlkel kabile dinlerine mensup olanlar dünya nüfusunun yaklaşık %5'idir; belli bir sistemleri yoktur, ortak kavramları vardır.
+- Örnekler: Dinka (Sudan), Ainu (Japonya; ahirete inanır), Maori (Yeni Zelanda), Ga (Gana), Nambalar (Malekula; zinayı haram sayar, sünnet olur).

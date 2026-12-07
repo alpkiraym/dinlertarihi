@@ -1,0 +1,18 @@
+# Eser–müellif listesi. Biçim: ünite | bölüm başlığı | eser | müellif | not
+1 | Milel ve Nihal | Kitâbü'l-Fasl fi'l-milel ve'l-ehvâ ve'n-nihal | İbn Hazm | Fisal da denir
+1 | Milel ve Nihal | Makâlâtü ehli'l-milel ve'n-nihal | Sâid el-Endelüsî
+1 | Milel ve Nihal | el-Milel ve'n-nihal | Şehristânî | türünün en önemli eserlerinden
+1 | Dinler Tarihi Bilimi | Esâtîr | Şemseddin Sâmi | 1878
+1 | Dinler Tarihi Bilimi | Târîh-i Edyân (1911) | Ahmed Midhat Efendi | 1911
+1 | Dinler Tarihi Bilimi | Dinler Tarihi (1935) | Hilmi Ömer | içerik bakımından aşılamamış kabul edilir
+1 | Dinler Tarihi Bilimi | Yeryüzündeki Dinler | Ömer Rıza Doğrul | 1949
+1 | Dinler Tarihi Bilimi | Mukayeseli Dinler Tarihi | Mehmet Toplamacıoğlu | 1966
+1 | Dinler Tarihi Bilimi | Bîrûnî'ye Göre Dinler ve İslam Dini | Günay Tümer | 1986
+1 | Dinler Tarihi Bilimi | Din Fenomeni | Mehmet Aydın | 1993
+1 | Dinler Tarihi Bilimi | Başlangıçtan Günümüze Dinler Tarihi | Ekrem Sarıkçıoğlu | 2002
+13 | Mormonlar | Mormon Kitabı | Joseph Smith | 1830
+13 | Mooncular | İlahi Prensip | Sun Myung Moon | Moonculuğun kutsal kitabı
+14 | Bâbîlik ve Bahâîlik | el-Beyân | Mirza Ali Muhammed (Bâb) | Kur'an'ı neshettiği iddia edilir
+14 | Bâbîlik ve Bahâîlik | Kitâb-ı Akdes | Bahâullah | Bahâîliğin kutsal kitabı
+14 | Kâdıyânîlik (Ahmedîlik) | Berâhîn-i Ahmediyye | Mirza Gulâm Ahmed | Urduca
+15 | Satanizm | Satanic Bible | Anton Szandor LaVey | Şeytan'ın Kilisesi'nin kurucusu

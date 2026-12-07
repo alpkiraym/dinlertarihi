@@ -1,0 +1,86 @@
+# Hint Dinleri (1): Hinduizm
+## Hint Dinlerinin Ortak Özellikleri
+: Maya = Sözlükte yanılgı, yanılsama ve gerçekliği olmayan bir şeyin hakikat sanılması; Hint dinlerinde bireyin gerçeği kavrayarak nihai kurtuluşa ermesini engelleyen unsur.
+: Samsara = Dünyadaki doğum-ölüm-yeniden doğuş döngüsü; dilimizde daha çok tenâsüh veya ruh göçü kavramıyla ifade edilir.
+: Karma = Ruhun samsara denilen fasit dairedeki hareketini düzenleyen prensibin adı.
+: Mokşa (nirvana) = Kişinin doğum-ölüm girdabından, dolayısıyla bunun neden olduğu her türlü acı ve kederden kurtulup mutlak aydınlanmaya kavuşması.
+| Ortak özellik | Anlamı
+| Maya veya avidyâ | Yanılgı; bireyin gerçeği kavrayarak nihai kurtuluşa ermesini engelleyen unsur
+| Samsara ve karma | Samsara doğum-ölüm-yeniden doğuş döngüsü; karma ruhun bu döngüdeki hareketini düzenleyen prensip
+| Mokşa veya nirvana | Doğum-ölüm girdabından kurtulup mutlak aydınlanmaya kavuşma
+- Hint dinlerinin ortak özellikleri: maya/avidyâ, samsara/karma ve mokşa/nirvana inançları.
+- Hint dinlerine göre varoluş acı ve kederden ibarettir; Caynizm, Budizm ve Sihizm bazen yaşayan Hindu mezhepleri gibi değerlendirilir.
+- Mokşa bu hayatta tecrübe edilir; bunu yaşayan kişiye jivanmukti denir.
+## Hinduizm'in Doğuşu ve Temel Özellikleri
+: Dharma = Vazife, hak, fazilet, ahlak, kanun, gerçeklik ve dürüstlük anlamlarına gelen, insanı kurtuluşa veya özgürlüğe götüren yol.
+: Politeizm = Çok tanrıcılık.
+: Henoteizm = Max Müller tarafından ortaya atılan, bir tanrıya bağlanırken diğer tanrıların varlığını da kabullenmeyi tanımlayan terim.
+: Monizm = Tekçilik; sadece tek bir yaratıcı gücün varlığını savunan görüş.
+| Hinduizm'i diğer dinlerden ayıran | Hinduizm'i Yahudiliğe benzeten
+| Belli bir kurucusunun ve âmentüsünün olmaması | Etnik kökenli olması ve Hint Yarımadası ile sınırlı kalması
+- Hinduizm mensuplarınca sanatana dharma (ezelî-ebedî şeriat) olarak anılır; Hinduizm adını Batılılar vermiştir.
+- Hinduizm'i diğer dinlerden ayıran en önemli özellik belli bir kurucusunun ve âmentüsünün olmamasıdır; etnik oluşu yönüyle Yahudiliğe benzer.
+- Ârî inançlarıyla yerli Dravidyen dünya görüşünün karışımından doğmuştur; yaşayan en eski millî dindir.
+- Bütün Hindular karma-tenasüh öğretisini kabul etmek zorundadır.
+## Hinduizm'in Tarihsel Gelişimi
+: Advaita = "İkilik yokluğu" anlamına gelen, madde ve ruhun (Atman ile Brahman'ın) bir ve aynı olduğunu savunan Hindu ekolü.
+: Eklektik (seçmeci) = Farklı felsefi veya sanat sistemlerinden alınan unsurların yeni bir sistem içinde yeniden kullanılması.
+| Dönem | Zaman | Değişimin kaynağı
+| Klasik Hinduizm | Başlangıçtan MS IX. yüzyıla (Advaita) | Kendi içindeki dönüşümler
+| Ortaçağ Hinduizmi | X–XVII. yüzyıl | İslam ile karşılaşma; Bhakti hareketi, Sihizm
+| Modern Hinduizm | 1830'dan günümüze | Hristiyanlık tesiri
+- Klasik Hinduizm'in devreleri: Vedalar, Sutralar, Destanlar, Puranalar, Son Darsana.
+- Puranalar dönemi Hinduizm'in yayılması açısından altın çağdır; Son Darsana döneminde Kumarila ve Şankara Advaita sistemini kurmuştur.
+- Ortaçağ Hinduizmi'nde bhakti-yoga yaygınlaşmış, Kabir ve Guru Nanak'ın Sih hareketi doğmuştur; değişimin kaynağı İslam'dır.
+- Modern Hinduizm (1830 sonrası) Hristiyanlık tesiriyle şekillenmiştir.
+## Hindu Kutsal Metinleri
+: Veda = Sanskritçe "bilmek" kökünden türeyen, "ilahi veya kutsal bilgi" anlamına gelen isim; Hinduizm'in temelini oluşturan, ne zaman ortaya çıktığı bilinmeyen ilahiler.
+| Grup | Anlamı | Eserler
+| Sruti | İşitilen; vahye, ilhama dayalı | Vedalar, Brahmanalar, Aranyakalar, Upanişadlar
+| Smriti | Anımsanan; akla, düşünceye dayalı | Ramayana, Mahabharata, Manu Yasaları, Sutralar, Puranalar, Dharma-şastralar
+- Vahyedilen (işitilen) metinlere sruti, akledilen (anımsanan) metinlere smriti denir.
+- Dört Veda: Rig (tanrılara övgü, en eski), Yajur (kurban formülleri), Sama (soma törenlerinde okunan ilahiler), Atharva (dua, büyü ve tılsım; en son).
+- "Hindu Talmudu" Brahmanalardır; Aranyakalar inzivadakilerin metinleridir; Upanişadlar Hint düşüncesinin en önemli ve en berrak kaynağıdır.
+- Mahabharata dünyanın en uzun destanıdır; Puranalar avatara inancını anlatır.
+## Tanrı Anlayışı
+: Avatara = Tanrının değişik biçimlerde yeryüzüne inerek insanlık tarihine müdahale etmesi (hulûl, enkarnasyon).
+| Tanrı | Temsil ettiği | Özellikleri
+| Brahma | Yaratıcı Tanrı | Diğer ikisinin gerisinde kalmıştır; bağımsız bir tapınağı ve tapınma biçimi yoktur
+| Vişnu | Koruyucu Tanrı | Değişik kılıklarda yeryüzüne inerek insanlara yardım ettiğine inanılır; en son Krişna kimliğiyle inmiştir
+| Şiva | Yıkıcı ve yok edici Tanrı | Ölüm ve zamanla özdeşleştirilir; çok kollu, dans eden bir kral şeklinde tasvir edilir
+- Hinduizm'de üçlü Tanrı sistemine trimurti denir: Brahma (yaratıcı), Vişnu (koruyucu), Şiva (yıkıcı).
+- Vişnu'nun yeryüzüne inişine avatara denir; en son Krişna kimliğiyle inmiştir.
+- Puta tapma törenine puja denir; cemaatle ibadet yoktur.
+## Kast Sistemi
+: Kast = Portekizce "saf, temiz" anlamındaki casta kelimesinden türeyen; aynı işi yapan, mirasçısı oldukları hak, ödev ve geleneklerle birbirine bağlı insanlar topluluğu; Hindu toplumunun dinden kaynaklanan farklı hak ve görevleri olan sınıflara ayrılmasının adı.
+: Sanyasin = Hayatının dördüncü devresinde dünyayla bütün ilişkisini kesip kutsal yerlerde dolaşarak bağışlarla geçinen, kutsal sayılıp saygı gösterilen kişi; tenasüh çemberinden kurtulma imkânlarının büyük olduğuna inanılır.
+| Kast | Mensupları | Görevi
+| Brahmanlar (Brahminler) | Din adamları; en üst sınıf | Vedaların kutsal sözlerini gözetmek, kutsal metinleri okumak ve açıklamak, dinî yaşamın yolunu göstermek, rahiplik yapmak, sadakaları kabul etmek
+| Kşatriyalar | Hükümdar sülalesi, yöneticiler ve savaşçılar | Vedaları öğrenmek, kendilerini amaçlarına odaklamak, bağış yapmak
+| Vaişyalar | Tüccar, esnaf, çiftçi, zanaatçı ve iş adamları | Kşatriyalara oranla daha az olsa da Vedaları okumak ve bağış yapmak
+| Şudralar | Yoksul işçiler, hizmetçiler ve köleler; Hindu toplumunun temeli | İlk üç sınıfın hizmetinde bulunmak; dinî görevleri yoktur
+- Dört kast: Brahmanlar (din adamları; baştan), Kşatriyalar (yönetici ve savaşçı; kollardan), Vaişyalar (tüccar, esnaf, çiftçi; göbekten), Şudralar (hizmetçi; ayaklardan).
+- İlk üç kast "iki defa doğanlar"dır; kast dışındakilere Parya (dokunulmazlar), en alttakilere Pancam denir.
+- Kastlar arası geçiş ancak bir sonraki doğuşta mümkündür; Hint Anayasası 1949'da Parya sınıfını yasaklamıştır.
+- Hayatın dört devresi: Brahmacarin, Grhasthya, Vanaprastha, Sannyâsa. Dört gayesi: dharma, artha, kâma, mokşa.
+## Karma ve Tenasüh
+- Karma, insanın bu dünyadaki işlerinin karşılığını başka bir hayatta alması (sebep-sonuç) ilkesidir; nihai amaç Brahma ile birleşmektir.
+- Tenasühün en eski kaynağı Upanişadlardır; Hinduizm'de ruh göçüne samsara denir ve tanrılar da tenasühe tabidir.
+- Gulât-ı Şîa, Mu'tezile'den Ahmed b. Hâbit, Karmatîler, Bâtınîlerin bir kısmı, Nusayrîler ve Dürzîler tenasühe inanır.
+- Reenkarnasyon iddiası için Bakara 2/28 delil getirilir; müfessirler ilk ölümü nutfe hâli olarak yorumlar.
+## Yoga, İbadet ve Dinî Gelenekler
+: Yoga = Sanskritçede "birlik, bağlılık" anlamına gelen; tenasüh çemberinden kurtulmayı sağlayacak metotların genel adı; en basit ve yaygın şekliyle insanın duygu ve düşüncelerini frenleme, "atın gemini tutma" yöntemi.
+: Samskara = Doğum, evlenme ve ölüm gibi insan hayatının geçiş dönemlerinde yapılan Hindu dinsel törenleri; amacı hayatın her dönemini kutsamak, bireyi zararlı etkilerden korumak ve bahtını açmaktır.
+- Yoga "birlik, bağlılık" demektir; bireysel benliği atman denilen en yüksek benlikte birleştirmeyi amaçlar.
+- Hindu ibadeti bireyseldir; ilk üç kast günde üç defa (sabah, öğle, akşam) ibadet eder, güne "Om" ile başlanır.
+- Hindistan'da resmî tatil olan 16 bayram vardır; ay takvimine bağlı oldukları için rü'yet-i hilâl meselesi Hindularda da görülür.
+- Samskara geçiş dönemi törenleridir; isim verme nama karana, erkek çocuğun dine girişi upanayanadır; cenazeler yakılır.
+## Hindu Mezhepleri ve Modern Dünyada Hinduizm
+| Mezhep | Tanrısı | Özellikleri
+| Şivacılık | Şiva | Şiva hem öldüren hem yaratan, kötüleri yok eden tanrıdır; zahitlerin piri ve koruyucusudur (mahayogi). Zahitliğe düşkündürler; kendine eziyet, sert yataklarda yatma gibi nefsi öldürme çabaları diğer mezheplerden fazladır
+| Vişnuculuk | Vişnu | Şivacılığın aksine asketizme ve öte dünyaya yönelik eylemlere fazla ilgi göstermez; Vişnu müşfik bir baba gibi tasavvur edilir
+| Şaktizm (Sakti) | Dişil tanrıçalar | Vişnu ve Şiva gibi tanrıların sakti denilen, çoğunlukla eşleriyle temsil edilen dişil gücüne inanırlar
+- Hinduizm'in üç temel mezhebi: Şivacılık, Vişnuculuk, Şaktizm.
+- Hristiyanlığa tepki olarak doğan akımlar: Arya-Samaj, Brahma-Samaj, Krişnacılık.
+- Şivacılar zahitliğe en düşkün mezheptir; Vişnu müşfik bir baba gibi tasavvur edilir; Şaktizm dişil tanrıçalara tapar (Kali şefkatli, Durga acımasız).
+- Bhakti hareketinin Hinduizm ile İslam'ı uzlaştırma gayreti Sihizm'in doğuşuna yol açmıştır; Swadhyaya "sessiz bir toplumsal devrim" diye nitelenir.

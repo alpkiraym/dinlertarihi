@@ -1,0 +1,302 @@
+# Giriş: Din ve Dinlerin Tasnifi
+> Milel ve nihal literatürü, dinler tarihi bilimi, dinin tanımı ve anlamı, diğer dinleri öğrenmenin önemi, dinin kaynağına dair görüşler, dinle ilgili temel terimler, dinlerin tasnifi ve ilkel kabile dinleri.
+
+## Milel ve Nihal
+: Milel ve nihal = İslami literatürde dinler ve mezhepler tarihiyle ilgili eserlerin ortak adı.
+¶ **Milel** kelimesi Arapçada **millet** (din ve şeriat) kelimesinin, **nihal** de **nihle**nin (din, dinî zümre, mezhep) çoğuludur. Millet kelimesi Kur'an-ı Kerim'de on beş yerde tebliğ eden peygambere nispetle geçmekte ve sadece "din" anlamında kullanılmaktadır.
+¶ Arapçada millet "din" anlamında olmasına ve onun yerine kullanılmasına rağmen her iki kelime arasında fark olduğu belirtilmektedir. **Din şahsi itaat ve inançtan doğmaktadır**, dolayısıyla her ferdin kendi dinî davranışıdır. **Millet ise dinin toplumsal ve kurumsal boyutudur.** Millet, dinî bir toplum birliği meydana getiren ve o toplumdaki sosyal hayatın temelini teşkil eden inançlar ve törenler sistemidir. Şehristânî de millet kelimesinin toplumsal yönüne vurgu yaparak onu **"belirli kurallara tabi sosyal birlik, bir dine mensup olanlar topluluğu"** olarak açıklamaktadır. Kur'an'da Hz. İbrahim'in (a.s.) "iyilik örneği ve önderi" anlamında bir ümmet olduğu belirtildiğinden onun dininden de millet diye bahsedilmekte, ancak klasik dönemde bu kelimeye daha çok "din ve şeriat" manası verilmektedir.
+¶ **Nihle** kelimesi "din, diyanet, şeriat; dava, iddia; bahşetme, verme" gibi manalara gelmektedir. Nihal kelimesi de "din" anlamında olmakla beraber milel ile nihal arasındaki fark, **nihal teriminin milletten daha az kapsamlı olması ve aynı milletin (dinin) içindeki inanca yönelik çeşitli akımları belirtmesidir.** Dolayısıyla nihal, zamanla muayyen bir dinin bünyesinde ortaya çıkan doktrinle ilgili temayülleri ve gruplaşmaları ifade etmeye başlamış ve "zümre, mezhep" manasını kazanmıştır.
+| Kavram | Anlamı | Kapsamı
+| Milel (millet) | Din ve şeriat; dinin toplumsal ve kurumsal boyutu | Genel olarak dinler
+| Nihal (nihle) | Din, diyanet; dava, iddia; zümre, mezhep | Aynı dinin içindeki farklı düşünce şekilleri, mezhepler
+### Şehristânî'de milel ve nihal
+¶ Nihal kelimesini farklı manada kullanan âlim **Şehristânî**'dir. Eserine *el-Milel ve'n-nihal* adını veren Şehristânî bu iki kavrama özel bir anlam yüklemektedir. İnanç noktasından insanlığı **"erbâbü'd-diyânât ve'l-milel"** ve **"ehlü'l-ehvâ ve'n-nihal"** diye ikiye ayıran Şehristânî, diyanat kelimesiyle birlikte kullandığı milel ile temelde ilahi menşeli olan veya böyle bir menşeden geldiği şüpheli görülen dinleri, ehvâ kelimesiyle beraber kullandığı nihal ile de batıl inançları kastetmektedir.
+¶ Şehristânî'ye göre insanlar ya başka bir kaynaktan aldıkları inançlara ya da kendi görüşlerine uyarlar:
+- **Ehlü'd-diyânât ve'l-milel:** Başka bir kaynaktan faydalananlardır. Bunları Kur'an gibi vahye dayanan veya Tevrat ve İncil gibi vahye dayandığı kabul edilen yahut Mecûsîlik ve Maniheizm'de olduğu gibi şüpheli bir kitaba sahip olan din mensupları olarak göstermek mümkündür.
+- **Ehlü'l-ehvâ:** Beşer kaynaklı inanç sahipleridir ve kendi iddialarını din olarak ileri sürmektedir. Şehristânî bu grubun içinde Sâbiîler'i, filozofları, putperestleri, Hint dinlerinin mensuplarını saymaktadır.
+¶ Dolayısıyla Şehristânî'de nihal kelimesi sadece mezhep ve felsefi ekolleri değil batıl dinleri de belirtmektedir. Şu hâlde **milel genel olarak dinleri, nihal ise aynı dinin içindeki farklı düşünce şekillerini, mezhepleri** ifade etmektedir.
+### Milel ve nihal literatürü
+¶ Zamanımıza ulaştığı tespit edilebilen ve bu adı taşıyan eserlerin ilki Mu'tezilî **Nâşi el-Ekber**'in *Kitâbü Usûli'n-nihal*'idir.
+¶ İslam tarihi boyunca din ve mezhepleri konu edinen eserlere **"makâlât, diyânât, fırak"** gibi isimler verilmişse de bu literatüre ait en meşhur adlandırma, her fırkanın itikadi görüşlerinin tenkide tabi tutulduğu **milel ve nihal** şeklindedir. Milel ve nihal başlıklı eserler diğerlerinden farklı olarak yalnızca İslam fırkalarını değil aynı zamanda diğer dinleri ve bu dinlerin mezheplerini de incelemektedir.
+¶ İslam hâkimiyetinin genişlemesi, farklı din ve mezhepleri değerlendirme mecburiyeti, Kur'ân'ın bu dinler hakkında bilgi vermesi, tebliğ vazifesi ve zaman içinde ortaya çıkan farklı yorum ve telakkilerin değerlendirilmesi zorunluluğu çeşitli din ve mezheplerle ilgili eserlerin kaleme alınmasına sebep olmuştur. Milel ve nihal şeklindeki adlandırma, özellikle IV. (X.) yüzyıldan bu yana sadece bir bölüm adı olarak değil aynı zamanda kitap adı olarak da kullanılmaktadır.
+¶ Bilindiği kadarıyla *el-Milel ve'n-nihal* adını taşıyan ilk eser **Abdülkāhir el-Bağdâdî**'nin (ö. 429/1037-38) kitabıdır. Bağdâdî, *el-Fark beyne'l-fırak* isimli kitabında kısaca temas ettiği konuları burada daha ayrıntılı biçimde ele aldığını belirtmekte ve yapılan atıflardan günümüze intikal etmeyen bu eserinde bütün din ve inançlara yer verildiği anlaşılmaktadır.
+¶ Tarihte yazılmış olan milel ve nihal kitaplarına örnekler:
+| Müellif | Eser
+| İbn Hazm | Kitâbü'l-Fasl (Fisal) fi'l-milel ve'l-ehvâ ve'n-nihal
+| Sâid el-Endelüsî | Makâlâtü ehli'l-milel ve'n-nihal (kaleme aldığını kendisi belirtir)
+| Şehristânî | el-Milel ve'n-nihal (türünün en önemli eserlerindendir)
+| Fahreddin er-Râzî (nispet edilen) | Kitâbü'l-Milel ve'n-nihal
+| Zeydî imamı Ahmed b. Yahyâ b. Murtazâ | Kitâbü'l-Milel ve'n-nihal
+| Şehfur b. Tâhir el-İsferâyînî | el-Milel ve'n-nihal
+| Bâkıllânî | el-Milel ve'n-nihal
+¶ Konuyla ilgili klasik eserler ve müellifleri şöyle de sıralanır:
+1. **Şehristânî**, *el-Milel ve'n-nihal* (milel: dinler, nihal: mezhep ve fırkalar)
+2. **Abdülkāhir el-Bağdâdî**, *el-Fark beyne'l-fırak*
+3. **İbn Hazm**, *Kitâbü'l-Fasl*
+4. **Bâkıllânî**, *el-Milel ve'n-nihal*
+5. **Tâhir el-İsferâyînî**, *el-Milel ve'n-nihal*
+¶ İslam tarihinde diğer dinlerle ilgili ilk bilgiler Kur'an'dan alınır. Daha sonra Abbâsî halifesi Ebû Ca'fer el-Mansûr'un baş danışmanı **İbnü'l-Mukaffa'** (ö. 139/756) diğer dinlere dair eserleri tercüme etmiş ve ettirmiştir. Bu alanın temel kaynakları arasında Bağdâdî'nin *el-Fark beyne'l-fırak*'ı, **Mutahhar b. Tâhir el-Makdisî**'nin *Kitâbü'l-Bed' ve't-târîh*'i ve İbn Hazm'ın *el-Fasl*'ı sayılır. Dinleri tarafsız bir tavırla inceleyen eserler arasında ise **Ebü'l-Meâlî Muhammed b. Ubeydullah**'ın (ö. 485/1092) *Beyânü'l-edyân*'ı ile **Bîrûnî**'nin (ö. 440/1048) *el-Âsârü'l-bâkıye* ve *Tahkīku mâ li'l-Hind* adlı eserleri anılır. Şehristânî de *el-Milel ve'n-nihal*'i yazarken Bağdâdî'nin eserinden yararlanmıştır.
+### Şehristânî'nin el-Milel ve'n-nihal'i
+¶ Kitabın ne zaman tamamlandığı belli olmamakla birlikte 1. cildin sonuna doğru verilen tarihe göre **1127-1128** yıllarında kaleme alındığı anlaşılmaktadır.
+¶ *el-Milel ve'n-nihal* **beş alt başlıktan (mukaddime) oluşan bir giriş ile iki ana bölümden** meydana gelmekte; birinci bölümde **vahiy kaynaklı dinlerle bu dinlerin mezhepleri**, ikinci bölümde **akıl kaynaklı inanç ve görüşler** ele alınmaktadır.
+>> Birinci mukaddime: Eserin yazılış amacının inanç ve doktrin açısından insanların durumunu ele almak olduğu belirtilir; insanlar kitabî din mensupları (ehlü'd-diyânât ve'l-milel) ve şahsi görüşlerine tabi olanlar (ehlü'l-ehvâ ve'n-nihal) olmak üzere ikiye ayrılır.
+>> İkinci mukaddime: İslam fırkalarının tasnifinde söz konusu olan asıl kriterler ortaya konur.
+>> Üçüncü mukaddime: Fırkalaşmanın temel sebebi olarak ileri sürülen ilk şüphe ve itirazların kaynağı ve bunların nasıl bir bölünmeye yol açtığı anlatılır.
+>> Dördüncü mukaddime: İslam toplumundaki ilk ayrılıkların ortaya çıkışı ve gelişmesi nakledilir.
+>> Beşinci mukaddime: Kitabın tertibinde takip edilen yöntem açıklanır.
+¶ Şehristânî "erbâbü'd-diyânât ve'l-milel"i **Müslümanlar, Ehl-i kitap ve kitap benzeri metinlere sahip olanlar** olmak üzere üç gruba ayırdıktan sonra din, millet, şir'at, minhâc, İslam, Haniflik, sünnet ve cemaat gibi konuyla ilgili kavramları açıklayıp bu üç gruptan her birini mezhepleriyle birlikte ele almaktadır.
+- **Müslümanlar:** İslam, iman, ihsan, usûl ve fürû, ayrıca usûl ehlinin tartışma alanını teşkil eden tevhid, adl, va'd, vaîd, sem' ve akıl kavramları açıklanmakta; bu kavramlardan kaynaklanan İslam mezhepleri, şer'î hükümler ve içtihad konularıyla meşgul olan fürû ehli hakkında bilgi verilip içtihad, müctehid ve taklide dair meseleler incelenmektedir. İslam mezhepleri olarak Mu'tezile, Cebriyye, Sıfâtiyye, Havâric ve Mürcie ile bunların alt grupları, ayrıca Şîa adı altında Keysâniyye, Zeydiyye, İmâmiyye, Gāliye ve İsmâiliyye ele alınmaktadır.
+- **Ehl-i kitap:** Müellif Ehl-i kitabı önce Tevrat ve İncil gibi bir kitaba sahip olanlarla kitap benzeri metinlere sahip olanlar diye ikiye ayırmakta, Ehl-i kitap ile ümmîler arasındaki farkları belirttikten sonra önce Yahudileri ve mezheplerini, ardından Hristiyanları ve mezheplerini, **"Men lehû şübhetü kitâb"** kısmında ise Mecûsîleri ve Seneviyye'yi incelemektedir.
+- **Ehlü'l-ehvâ ve'n-nihal:** Bu gruba girenler hakkında önce genel bilgi verildikten sonra Sâbiîler, felâsife, Câhiliye dönemi Arap inançları ile Hint dinleri ele alınmakta; Sâbiîler başlığı altında ashâbü'r-rûhâniyyât, ashâbü'l-heyâkil ve'l-eşhâs ve ashâbü'l-Harnâniyye; felâsife başlığı altında da Yunan ve İslam filozoflarıyla Câhiliye Arapları'nın inançları ve Hint dinleriyle filozofları anlatılmaktadır.
+¶ Şehristânî konuların sistemli ve düzenli biçimde ele alınmasına dikkat etmekte, meseleleri mantıki bir düzen içerisinde işlemekte, konuyla ilgili temel kavramları açıkladıktan sonra ayrıntılara girmektedir. Müellif her fırkanın görüşünü kendi kaynaklarından naklettiğini ve bu işi yaparken tamamen objektif kaldığını belirtmektedir.
+¶ *el-Milel ve'n-nihal*, kısa zamanda bu sahanın bir klasiği hâline gelmiş olup bazı müelliflerce kendi alanının en iyi kitabı olarak kabul edilmektedir. Sem'ânî *el-Ensâb*'da ve Seyfeddin el-Âmidî *Ebkârü'l-efkâr*'da İslam mezhepleri konusunda *el-Milel ve'n-nihal*'den alıntılar yapmış, İbn Haldûn *Mukaddime*'nin Şiîler'le ilgili bölümünde ondan istifade etmiştir.
+¶ **Eserin meşhur olmasının sebepleri:**
+1. Eserin âdeta bir **dinler ve mezhepler ansiklopedisi** olarak görülmesi.
+2. Müellifin konuları işlerken **oldukça tarafsız** kalmaya çalışması. Nitekim Şehristânî'de gerek Bağdâdî gerekse İbn Hazm'daki sert ve katı tutum görülmemektedir. Müellifin, önceki yazarlardan farklı olarak fikir ve görüşleri olduğu gibi verip günümüz dinler tarihi araştırmalarında uygulanan **nitelendirici (tasvirî) metodu** erken sayılabilecek bir dönemde kullanmış olması eserinin önemini daha da artırmaktadır.
+¶ **el-Milel ve'n-nihal'e yöneltilen eleştiriler:**
+- **Fahreddin er-Râzî** *Münâzarât*'ında, eserin İslam mezheplerine dair bölümünün Bağdâdî'nin *el-Fark beyne'l-fırak*'ından alınma olup kitabın yegâne orijinal yönünün **Hasan Sabbâh'a ait dört bölümün tercümesi** olduğunu ileri sürmüşse de bu eleştiri, Râzî'nin dört bölümün tercümesiyle ilgili tespiti dışında doğru kabul edilmemektedir.
+- Bir başka tenkit de mezheplerin sayısıyla alakalıdır. Şehristânî, **yetmiş üç fırka hadisi**ndeki sayıları gerçek manasında aldığı için mezheplerin sayısını hadisteki rakamlara ulaştırmaya çalışmış; İslam'dan doğan mezheplerin sayısı yetmiş üç rakamını aştığı hâlde diğer dinlerin mezhepleri bu rakama erişememiştir.
+¶ **Faydalandığı eserler:** Şehristânî hangi eserlerden faydalandığını belirtmemekte, ancak daha önceki çalışmaların usullerini beğenmediğini ve bunların mezheplerin teşekkülü hususunda belli bir esasa riayet etmediğini söylemektedir. Bununla birlikte Mu'tezile mezhebine dair bilgi verirken Ka'bî, İbnü'r-Râvendî, Eş'arî ve Ca'fer b. Harb'in, Havâric konusunda Kerâbîsî'nin, İslam dışı mezheplerde Ebû Îsâ el-Verrâk'ın isimlerini zikretmektedir. Müellif mezheplerle ilgili bölümde Abdülkāhir el-Bağdâdî'den faydalanmakla birlikte Râzî'nin iddia ettiği gibi bilgileri tamamen ondan almış değildir. Diğer taraftan Müberred'in *el-Kâmil*'inden, Ebü'l-Kāsım el-Ensârî'nin *el-Gunye*'sinden alıntılar yapmış, muhtemelen İbnü'n-Nedîm'in *el-Fihrist*'inden istifade etmiştir. Câhiliye dönemi Arapları'nın inançları ile Hint dinleri hususunda İbn Hişâm, Ya'kūbî, Mes'ûdî, Kādî Abdülcebbâr, Hasan b. Mûsâ en-Nevbahtî ve Ebû Îsâ el-Verrâk'tan, Mecûsîlik konusunda da Ceyhânî'den faydalanmıştır. Felâsife bölümünde Yunan hakîmleri ve İbn Sînâ hakkında bilgi vermekte, kadîm hikmetle nebevî hikmet, Yunan filozoflarından birçoğu ile bazı peygamberler arasında ilişki kurmaktadır. Bu bölümde ayrıca İbn Sînâ'nın görüşlerini değerlendirmektedir.
+* Milel genel olarak dinleri, nihal ise aynı dinin içindeki farklı düşünce şekillerini, mezhepleri ifade eder.
+* Şehristânî insanları "erbâbü'd-diyânât ve'l-milel" (vahiy veya kitap kaynaklı) ve "ehlü'l-ehvâ ve'n-nihal" (beşer kaynaklı) diye ikiye ayırır; Sâbiîleri, filozofları, putperestleri ve Hint dinlerini ikinci gruba koyar.
+* Milel ve nihal adını taşıyan ve günümüze ulaşan ilk eser Nâşi el-Ekber'in Kitâbü Usûli'n-nihal'idir; bu adı taşıyan bilinen ilk kitap ise Abdülkāhir el-Bağdâdî'nindir.
+* Şehristânî'nin eseri tarafsız ve tasvirî yöntemi, ansiklopedik içeriği sebebiyle meşhur olmuştur; 73 fırka sayısına bağlı kalması eleştirilmiştir.
+
+## Dinler Tarihi Bilimi
+### Tanımı, konusu ve metodu
+: Dinler tarihi = Günümüzde mensubu bulunan veya bulunmayan bütün dinlerin tarihini, inanç, ibadet ve ahlak sistemlerini ve dinî kurumlarını tarafsız olarak ele alıp inceleyen bilim dalı.
+- **Konusu:** Dinler tarihi, beşerî kültürün çeşitli halkalarında uzun zaman yaşamış ve daha sonra çeşitli nedenlerle ortadan kalkmış dinler de dâhil olmak üzere bugün yeryüzünde yaşamakta olan bütün dinleri inceleme konusu yapar.
+- **Metodu:** Dinler tarihinin temel metodu **tarihî karşılaştırmalı metot**tur. Bu bakımdan dinler tarihine **Karşılaştırmalı (Mukayeseli) Dinler Tarihi** de denir. Dinler tarihi dinlerin doğuşu, gelişmesi, yok olması gibi konularda tarih metoduna başvurur; felsefe gibi zihinsel kurgularla dinî olguları yorumlamaya kalkışmaz.
+### Din bilimleri arasındaki yeri
+¶ Dinleri objektif olarak inceleyen bilim dallarından oluşan gruba **din bilimleri** denir. Din bilimleri içinde mütalaa edilen alt bilim dalları şunlardır:
+| Bilim dalı | Konusu
+| Dinler tarihi | Bütün dinlerin tarihini, inanç, ibadet ve ahlak sistemlerini ve kurumlarını tarafsız olarak inceler
+| Din fenomenolojisi | Çeşitli dinlerin kutsal eylemlerini, kutsal mekân ve zamanlarını, kutsal nesnelerini ve kutsal şahıslarını konu edinir
+| Din sosyolojisi | Din ile toplum arasındaki ilişkileri ve bu ilişkilerden doğan olguları, dinî grupları inceler
+| Din psikolojisi | Dinin fert üzerindeki etkilerini; fertlerin dinden kaynaklanan tecrübe, his, ideal ve beklentilerini inceler
+| Din felsefesi | Başta Tanrı inancı olmak üzere dinî inanç ve hükümlerin mantığını ve geçerliliğini ortaya koymaya çalışır
+### Batı'da ve Türkiye'de dinler tarihi çalışmaları
+¶ Batı'da diğer dinlere yönelik çalışmalar **16. yüzyılda ilkel kabile dinleri** üzerine yapılan araştırmalarla başlamıştır. **Max Müller**, **Emile Durkheim**, **Edward B. Tylor** ve **Wilhelm Wundt** bu alanda eser verenler arasındadır. Max Müller'in *Introduction to the Science of Religion* adlı eseri 1873'te Londra'da yayımlanmıştır. 19. yüzyılda pozitivist ve materyalist düşüncenin güçlenmesiyle ateizm yükselmiş; Darwin'in evrim teorisi de böyle bir ortamda kendisine zemin bulmuştur.
+¶ Türkiye'de bu alandaki ilk çalışma **Şemseddin Sâmi**'nin **1878**'de yayımlanan *Esâtîr* adlı eseridir. Sonraki dönemde öne çıkan çalışmalar şunlardır:
+| Yıl | Müellif | Eser
+| 1878 | Şemseddin Sâmi | Esâtîr
+| 1911 | Ahmed Midhat Efendi | Târîh-i Edyân
+| 1912-1915 | Mahmud Esad b. Emin Seydişehrî | Târîh-i Edyân
+| 1922 | Şemseddin Günaltay | Târîh-i Edyân
+| 1935 | Hilmi Ömer | Dinler Tarihi (içerik bakımından aşılamamış kabul edilir)
+| 1949 | Ömer Rıza Doğrul | Yeryüzündeki Dinler
+| 1966 | Mehmet Toplamacıoğlu | Mukayeseli Dinler Tarihi
+| 1986 | Günay Tümer | Bîrûnî'ye Göre Dinler ve İslam Dini
+| 1993 | Abdurrahman Küçük – Günay Tümer | Dinler Tarihi
+| 1993 | Mehmet Aydın | Din Fenomeni
+| 1998 | Şaban Kuzgun | Dinler Tarihi
+| 2002 | Ekrem Sarıkçıoğlu | Başlangıçtan Günümüze Dinler Tarihi
+* Dinler tarihinin temel metodu tarihî karşılaştırmalı metottur; bu yüzden "Karşılaştırmalı Dinler Tarihi" de denir.
+* Din bilimleri: dinler tarihi, din fenomenolojisi, din sosyolojisi, din psikolojisi, din felsefesi.
+* Türkiye'deki ilk dinler tarihi çalışması Şemseddin Sâmi'nin Esâtîr'idir (1878).
+
+## Dinin Tanımı ve Anlamı
+### Etimoloji
+¶ Dil âlimleri, din kelimesinin Arapça **deyn** kökünden masdar veya isim olduğunu kabul ederler. **Cevherî** dinin "âdet, durum; ceza, mükâfat; itaat" şeklinde başlıca üç anlamını verir ve terim olarak dinin bu son anlamdan geldiğini belirtir. **Râgıb el-İsfahânî** sadece "itaat" ve "ceza" (karşılık) anlamlarını kaydetmiştir. **İbn Manzûr** bunlara "hesap" ve "İslam"ı da eklemiş, ayrıca deynin masdar, dinin isim olduğu yolundaki bir görüşü aktarmıştır. Genel olarak dinin terim anlamına yakın olanlar şunlardır: ceza ve karşılık, İslam, örf ve âdet, zül ve inkıyad, hesap, hâkimiyet ve galibiyet, saltanat ve mülkiyet, hüküm ve ferman, makbul ibadet, millet, şeriat, itaat. Arapça dışındaki Sâmî diller yanında Farsça ve Sanskritçe gibi diğer bazı dillerde de din kelimesini andıran lafızlar vardır.
+¶ Müsteşrik **Macdonald**, klasik Arap sözlüklerinde sıralanan anlamlara göre birbirinden ayrı üç din kelimesi seçilebildiğini belirtir:
+1. Ârâmî-İbrânî dilinden olup **"hüküm"** manasına gelen kelime.
+2. Halis Arapça olup **"örf, âdet"** manasına gelen ve birincisiyle yakınlığı bulunan kelime.
+3. **"Din"** manasını ifade eden ve Farsça vasıtasıyla (**daena**) gelen kelime.
+¶ İbrânî-Ârâmî dilindeki din (hüküm) ile Arapça asıllı deynin anlamları arasında sanıldığının aksine fazla bir farklılık yoktur. Semantik bakımdan "belirli bir zamanda ödenmesi gereken borç" anlamındaki deyn giderek "örf, âdet" karşılığında din şeklini almış, daha sonra da "Allah'ın hükmü ve yönetimi" anlamını kazanmıştır.
+¶ Din kavramının karşılıkları farklı dillerde şöyledir:
+| Dil | Kelime | Anlamı
+| Arapça | Din | Ceza, itaat, üstün gelme, âdet, şeriat
+| İbranice | Dat | Kanun
+| Sanskritçe | Dharma (sanatana dharma) | Ebedî hakikat
+| Pali | Dhamma | Budist kutsal metinlerinde din
+| Latince kökenli Batı dilleri | Religion (religio) | Saygı
+### Kur'an'da din
+¶ Kur'an-ı Kerim'de din kelimesi **doksan iki yerde** geçmekte ve başlıca şu anlamlarda kullanılmaktadır: zül, yönetme-yönetilme, itaat, hüküm, tapınma, tevhid, İslam, şeriat, hudud, âdet, ceza, hesap, millet.
+¶ Kur'an'da dinin geçtiği sûrelerin nüzul sıralarını dikkate alarak bu terimin semantik gelişmesini inceleyenler olmuştur. **Yvonne Yazbeck Haddad**'ın tespitine göre din kelimesinin geçtiği âyetlerin **yaklaşık yarısı Mekkî, yarısı Medenî**'dir. Mekke döneminin ilk zamanlarında inen âyetlerde din terimi "yevm" kelimesiyle birlikte **"yevmü'd-dîn"** (din günü; hesap, ceza-mükâfat günü) şeklinde geçer. Yevmü'd-dîn tabiri sonraki Mekkî ve Medenî âyetlerde tekrar edilmemektedir. Bu tabir, ilk dönem âyetlerinin genel muhtevasına uygun olarak insanın iman ve ameline göre hesaba çekileceği ahiret gününü ifade eder. Mekke devrinin ikinci yarısında nâzil olan dinle ilgili âyetler incelendiğinde bu âyetlerde artık ilk dönemlerde vurgulanan **sorumluluk ve hesaptan tevhid ve teslimiyete** geçildiği görülür.
+¶ Yukarıdaki bilgilerin ışığı altında din kavramının İslami kaynaklardaki anlamlarını şu şekilde gruplandırmak mümkündür:
+1. Ceza (karşılık), mükâfat, hüküm, hesap.
+2. Üstün gelme, hâkimiyet, zelil kılma, zorlama.
+3. İtaat, teslimiyet, hizmet, ibadet.
+4. Âdet, yol, kanun, şeriat, millet, mezhep.
+¶ Kur'an'da din terimi "yol, hayat tarzı, hesap günü, hüküm" ve benzeri anlamlarda kullanılmaktadır. Buna göre din, insanın her türlü inancını, düşüncesini, tavır ve davranışlarını ifade eden, insanın yaşam tarzı ya da yaşamında izlediği yol anlamına gelmektedir. Diğer taraftan Kur'an, din terimini özel anlamda İslam dini için de kullanmakta ve "Allah katında din İslam'dır" (Âl-i İmrân 3/19) demektedir. Bir diğer ifadesinde ise "Kim İslam'dan başka bir din seçerse bu ondan kabul edilmeyecektir" (Âl-i İmrân 3/85) buyrulmaktadır. Din, insanın benimseyip takip etmesi için esasının Allah tarafından belirlendiği bir hayat tarzı olarak İslam'ı ifade etmektedir. Erken dönem Müslüman âlimler de eserlerinde dini Kur'an'daki bu anlama uygun şekilde kullanmışlar, her türlü hayat tarzını din olarak ele almışlardır. Başta milel ve nihal türü eserler kaleme alan yazarlar olmak üzere, dinler tarihine ilişkin eserler veren İslam âlimlerinin çalışmalarında insanın düşünce ve inanç sistemini ve her türlü tavır ve davranış kalıplarını belirleyen tüm yaşam modelleri birer dinsel gelenek olarak ele alınıp incelenmiştir. Abdülkāhir el-Bağdâdî'nin *el-Fark beyne'l-fırak* başlıklı çalışması buna bir örnek olarak verilebilir.
+### Dinin tanımları
+¶ **Sözlükte** din: kanun, hesap, hüküm, ceza, ödüllendirme, saygı, itaat, teslimiyet, hizmet, ibadet, egemenlik, âdet, yol, mezhep, millet.
+| Tanımlayan | Tanım
+| Seyyid Şerîf el-Cürcânî | Din, akıl sahiplerini peygamberin bildirdiği şeyleri kabule çağıran ilahi bir kanundur.
+| Tehânevî | Din, akıl sahiplerini kendi iradeleriyle hâlde salaha, ahirette felaha sevk eden ilahi bir kanundur.
+| Emile Durkheim | Din, bir cemaatin meydana gelmesini sağlayan ayin ve inançlar sistemidir.
+| Genel tanım | Din, inançlar, davranışlar ve sosyal hayatın belirli şartlarına göre oluşturulmuş kurumlar sistemidir.
+| Genel tanım | Din, insanların mutlu bir hayat sürmesini amaçlayan; Tanrı'nın veya din kurucularının kutsal kitaplarda yer alan sözlerinden, insanların bu amacın gerçekleşmesi için yaptıkları davranışlardan ve oluşturdukları kurumlardan meydana gelen bir sistemdir.
+¶ İslam âlimlerinin yaygın tanımı **"Akıl sahiplerini kendi hür iradeleriyle en iyiye sevk eden ilahi bir kanun"** şeklindedir. Bu tanıma göre dinin unsurları şunlardır: **ilahî olması, akıl sahiplerine hitap etmesi, irade hürriyetine dayanması, mutlak doğru ve iyi olanı emretmesi.**
+¶ Batılı âlimlerin yaygın tanımında din; ayrılmış, yasaklanmış kutsal şeylere dair inanç ve eylemlerin, bunları benimseyenleri **ümmet** denilen manevi bir cemaat hâlinde birleştiren dayanışmalı bir sistemi olarak tarif edilir. Bu tanıma göre din sayılacak bir sistemde dört unsur bulunmalıdır:
+| Unsur | İçeriği
+| Zihnî | Aşkın varlığın kabulü
+| Hissî | Ona karşı kalbî sevgi duymak
+| Taabbüdî | Bu sevginin ibadetle ispatı
+| İçtimaî | Bir topluluk oluşturulması
+### Dinin anlam ve değeri
+¶ Dinin ne olduğu, insan yaşamındaki yeri ve karmaşık yapısı öteden beri tartışılmaktadır. İnsanın olduğu her zaman diliminde ve her yerde dinin de var olduğu ve insanların da mutlaka bir inanç sistemi içerisinde oldukları bir gerçektir. Bununla birlikte özellikle 19. yüzyıldan itibaren çeşitli alanlarda yaygın kabul gören pozitivist teoriler doğrultusunda metafizik değerlere ve dine yönelik sorgulamalar, insanlık tarihinde dinin yerine ve dinin kökenine yönelik pozitivist değerlendirmeleri de beraberinde getirmiştir.
+¶ Buna göre din tekâmül geçirmiş; ruhçuluk ve tabiata tapınma ile iç içe olan mitolojik dönemi, metafiziğe dayalı değerler dönemi izlemiştir. Bu anlayışa göre Tanrı inancında, çoktanrıcılıktan tektanrıcılığa doğru bir değişim vardır. **Hegel**, insanlık tarihinde "din çağı"ndan önce bir "sihir ve büyü çağı" olması gerektiği üzerinde durmuş; **Frazer** ise insanlığın erken dönem tarihinde, büyü ve sihir gücüyle insanlığın doğayı kontrol altına alabileceğinin düşünüldüğü bir zaman diliminin varlığından söz etmiştir. Bu etkili olmayınca insanlar bu defa kendilerinden daha üstün saydıkları ruhlara, tanrılaştırılmış atalara ve diğer tanrısal varlıklara yönelmeye başlamışlardır. "Kutsal" ve "Tanrı düşüncesi" açısından ise ata ruhlarına tapınma ve çoktanrıcılık insanlığın erken dönem din tecrübesinin tezahürleri olarak yaşanmıştır. Bu pozitivist bakış açısına göre din doğal olarak insanlık tarihinde zaman içerisinde ortaya çıkan bir değerdir; dolayısıyla insanlık tarihinde dinî inanç ve değerlerin olmadığı bir dönemin de olması gerekir. Nitekim bu bakış açısı doğrultusunda bazı antropologlar ve din tarihçileri eserlerinde Okyanusya'da yaşayan kimi "dinsiz" kabilelerden bahsetmişlerdir.
+¶ **Ninian Smart**'ın vurguladığı gibi din tarih boyu insan yaşamının ayrılmaz bir parçası olmuştur. Ayrıca **Mircea Eliade** gibi araştırmacıların yaptıkları çalışmalarda kimi antropologlarca "ilkeller" olarak tanımlanan yerlilerin inançlarının hiç de evrimci pozitivist teorilerin iddia ettiği gibi iptidai olmadığı, tam tersine gelişmiş olarak tanımlanan dinsel geleneklerde var olan özelliklerin bu geleneklerde de mevcut olduğu ortaya konulmuştur. Dinin ilkelliği ve gelişmişliğinde ise ilgili dine mensup olan insanların sosyokültürel yaşamları belirleyici olmuştur.
+¶ Çeşitli Batı dillerinde **religio** ya da **religion** terimleriyle ifade edilen dinin nasıl anlaşılması gerektiği konusunda Batı'da da çeşitli görüş ayrılıkları mevcuttur. Yapılan tanımlarda kişilerin içinde bulundukları toplumun temsil ettiği dinsel geleneğin karakteristik özellikleri de önemli rol oynamıştır. Batı'da aydınlanma döneminden itibaren dile getirilen tanımlamalar efradını câmi, ağyarını mâni bir tarif değildir.
+¶ Öncelikle her dinsel gelenekte, o geleneğe bağlı olan kişinin duygularını, düşüncelerini yönlendiren ve kişinin belirli şeylerin varlığına ya da yokluğuna, doğruluğuna ya da yanlışlığına inancını ifade eden bir yapı vardır. İnancı, yalnızca bazı metafizik ya da aşkın varlıkların var olduğunu kabullenmeyle sınırlamak doğru değildir. Zira metafizik ya da aşkın âleme yönelik bir varlığın veya varlıkların mevcudiyetini kabullenme kadar bunların yokluğunu kabullenme de bir inançtır. Örneğin İslam'da Allah'a inanma, Allah'tan başka hiçbir gücün var olmadığına inanmayı da içermektedir. Ayrıca her dinsel gelenek, muhatap aldığı insanın tavır ve davranışlarını, yaşamını bir düzene sokma hedefini taşır.
+¶ Din, şu üç alanı belirleyen ve disiplin altına alan bir sistemdir:
+1. İnsanın düşünce ve inanca dayalı değerlendirmelerini içeren **zihinsel fonksiyonları**,
+2. Her türlü **tavır ve davranışları**,
+3. İnsanın diğer insanlarla ilişkilerini ve kurumsal yönünü ifade eden **sosyal yapısı**.
+¶ Ölüm nedir, ölüm sonrası neyi ifade etmektedir? İnsan, ontolojik ve teleolojik meraklarını ve sorularını ancak yüce aşkın varlığı hesaba katarak tatmin edici şekilde cevaplama imkânı bulabilmektedir.
+¶ Dinî inanç ve değerler insanın ahlaki yapısıyla da yakından ilgilidir. Ahlak ve din ilişkisine yönelik çeşitli görüşler ileri sürülmekte ve dinin ahlakın kaynağı olup olmadığı araştırılmaktadır. Ancak bütün bu tartışmalar bir tarafa bırakılırsa dinin ahlaki tutum ve davranışların sürdürülmesinde önemli bir olgu olduğu gerçektir.
+¶ Din, tarih boyu metafizik âlemle insan arasındaki ilişkinin kurulmasında, insanın yaşamında yer verdiği üstün güç ya da güçlerin tanımlanıp ifade edilmesinde ve insanın sığınma ve yakarma gibi duygularını cevaplamada önemli bir rol oynamıştır. Bazı konularda iyi, kötü, günah olan ve olmayan konularında farklı tutumlar sergilemiş olsalar da dinler, insanın mal, can, ırz ve yaşam haklarının korunması, anne ve babaya saygı, fitne ve kötülükten uzak durulması ve benzeri temel konularda genelde benzer yaklaşımlar içerisinde olmuştur. Dinin tarih boyu üstlenmiş olduğu önemli işlevlerden bir diğeri de toplumsal yapının tesisinde ve devamında oynadığı olumlu roldür.
+* Din kelimesi Arapça deyn kökündendir; Kur'an'da doksan iki yerde geçer, âyetlerin yaklaşık yarısı Mekkî yarısı Medenîdir.
+* İlk Mekkî âyetlerde din "yevmü'd-dîn" (hesap günü) şeklinde geçer; Mekke döneminin ikinci yarısında vurgu tevhid ve teslimiyete kayar.
+* Dinin karşılıkları: İbranice dat (kanun), Sanskritçe dharma (ebedî hakikat), Pali dhamma, Latince religio (saygı).
+* İslam âlimlerine göre din akıl sahiplerini hür iradeleriyle en iyiye sevk eden ilahi kanundur; Batılı tanımda dinin zihnî, hissî, taabbüdî ve içtimaî unsurları vardır.
+
+## Diğer Dinleri Öğrenmenin Önemi
+¶ Dinler tarihi sayesinde diğer dinler hakkında bilgi sahibi olmanın İslam açısından hiçbir zararı bulunmadığı gibi pek çok faydası vardır. **Ebü'l-Hasan en-Nedvî**, karşılaştırmalı ibadet tarihini ele aldığı *el-Erkânü'l-erbaa* adlı kitabında, **Hz. Ömer**'in İslam öncesi câhiliye âdetlerini bilmeyen kimsenin İslam'a zarar vermesinden endişe ettiğini nakleder. **Kanûnî Sultan Süleyman**'ın da Süleymaniye Camii vakfiyesinde caminin imamında aranacak vasıflar arasında, İslam'ın hakikatini ortaya koyabilmesi için mukayeseli dinler ve dinler tarihini bilmesini şart koştuğu bilinmektedir.
+¶ Diğer dinleri bilmek din hizmetleri açısından şu faydaları sağlar:
+1. **Genel kültürü** artırır; kendi dinimizin değerini takdir edebiliriz.
+2. Diğer din mensuplarıyla **sağlıklı bir iletişim** kurmaya ve diyalog geliştirmeye yardımcı olur. Küreselleşen dünya, ırkı, dini, kültürü farklı insanları bir arada yaşamak zorunda bırakmıştır; son yıllarda dünya gündeminde önemli yer tutan dinlerarası diyalog çalışmaları açısından da diğer dinleri bilmek gerekir.
+3. **Misyonerlik** faaliyetlerini tanımayı, misyoner grupların propagandalarına cevap vermeyi ve tedbir almayı kolaylaştırır.
+4. **İslam'ı** diğer din mensuplarına daha iyi anlatmayı, İslam'ı doğru anlatıp diğer dinlerden farkını ortaya koymayı sağlar; diğer dinler hakkında bize sorulacak sorulara cevap verebiliriz.
+5. İslam'a karışmış **hurafeleri** (İsrâiliyyât ve Mesîhiyyât) tanıyıp tespit edebilmeyi sağlar. Kur'an'da eleştirilen diğer dinlerin özelliklerinin bizde olup olmadığını anlarız.
+6. Din konusundaki **eksiklikleri ve yanlışları** tanımayı sağlar.
+7. **İslam'ı günümüz şartlarında** daha iyi yorumlamaya ve yaşanılır bir din hâline getirmeye yardımcı olur.
+8. **Din hizmetlerini** daha verimli hâle getirmeye yarar.
+: İsrâiliyyât = İslam inancına zaman içinde Yahudi kültüründen karışan haber ve hurafeler; kaynağı olarak Vehb b. Münebbih ve Ka'bü'l-Ahbâr gösterilir.
+: Mesîhiyyât = İslam inancına zaman içinde Hristiyan kültüründen karışan haber ve hurafeler; kaynağı olarak Temîm ed-Dârî ve İbn Cüreyc gösterilir.
+~ Diğer din ve kültürlerden geçtiği belirtilen hurafelere örnekler: hadis diye rivayet edilen "zina mahsulü çocuğun cennete giremeyeceği" sözü Yahudilikten; anne ve babanın, büyüklerinin yanında kendi çocuğunu kucağına alıp sevemeyeceği anlayışı Hristiyanlıktaki ruhbanlıktan; halk arasında yaygın olan mezar ve yatır ziyaretleri Şamanizm'den geçmiştir.
+* Diğer dinleri bilmek: genel kültür, sağlıklı iletişim ve diyalog, misyonerliğe karşı tedbir, İslam'ı daha iyi anlatma, hurafeleri (İsrâiliyyât, Mesîhiyyât) tespit, eksikleri görme, İslam'ı günümüze göre yorumlama ve din hizmetlerinin verimi açısından önemlidir.
+* Hz. Ömer'in câhiliye âdetlerini bilmeyenin İslam'a zarar vereceği endişesi ve Kanûnî'nin Süleymaniye imamına dinler tarihi bilme şartı koyması bu önemin tarihî örnekleridir.
+
+## Dinin Kaynağı
+¶ İslam inancına göre dinin kurucusu Allah'tır; bütün sahih dinler Allah'tan gelmiş ve safiyetlerini korudukları sürece yürürlükte kalmışlardır. Dinin başlangıcı hakkında kesin bir şey söylemek mümkün değildir. Dinin kaynağı hakkındaki görüşler **evrimci görüş** ve **vahiy temelli görüş** olmak üzere iki ana başlık altında toplanmaktadır.
+### Evrimci görüş
+¶ **Darwin** canlıların biyolojik evrimle ortaya çıktığını iddia etmiştir. Evrimci görüş, Darwin'in evrim teorisinden yola çıkarak dinin kaynağını insanın biyolojik evrimine bağlamakta ve dinin, insanın biyolojik yapısına paralel kültürel bir evrimin sonucu olduğunu savunmaktadır. Evrimcilere göre din insan hayatından çıkıyor, yerini bilime terk ediyordu; onlara göre din en büyük saçmalıktı. Dinin kökeni hakkındaki ilk açıklamalar doğacılık (natürizm) kuramına dayanılarak yapıldı.
+| Düşünür | Dinin kaynağı hakkındaki görüşü
+| Herbert Spencer | Ölü ruhlarına inanç, en eski doğaüstü inançların temelidir; evrimde ilk merhale atalara tapınmadır.
+| Edward Burnett Tylor | Dinî inancın ilk şekli ruhlara inançtır (animizm). 1861'de yayımladığı *Primitive Culture* adlı kitabında dinin başlangıcını animizme dayandırmıştır: maddi şeylerden ayrı olarak bir de onlara şekil veren ruhlar vardır.
+| Robert R. Marett (Tylor'un öğrencisi) | İlkel insan ayrı ayrı varlıklara şahsiyet kazandırmadan önce bütün âleme yayılan, hayat veren tek bir güç düşünmüş olmalıdır. Dinin kaynağı, kendini alışılmamış nesne ve olaylarda gösteren, olağanüstü etkilere sebep olan, ancak şahsiyeti bulunmayan umumi dinamik güçte aranmalıdır. Dinde mantık ve düşünce yoktu, din heyecansal bir durumdu.
+| James Frazer | Dinin kökeni büyüdür. İnsan büyü hareketleriyle diğer varlıkları kontrol altına almaya çalışmış, bunlar etkisiz kalınca dine dönmüştür. Ona göre din insan için bir yanılsamaydı.
+| William Robertson Smith | Dinin kökeni totemizme dayanır; totemci görüşün en hararetli savunucusudur.
+| Sigmund Freud | Dinin kaynağının totemciliğe dayandırılması konusunda en yaygın nazariye ona aittir.
+| Emile Durkheim | Dinin temel fikri kutsallıktır, bu da sosyal yaptırıma dayanır; dinin başlangıcı totemizmdir.
+| Henri Bergson | Akıl sahibi insanların dini nasıl benimsediğini açıklamak için onu açgözlü papazlara ve onlarla iş birliği hâlindeki toplumsal sınıflara dayandırmışlardır.
+¶ Bu antropologlar için bütün dinler saçmaydı; insan tabiattan korktuğu veya cemaat şuurunu devam ettirmek istediği için dine yönelmişti. Evrimci görüş dini saf dışı etmek istiyordu. Fakat bu hayal kırıklığına dönüştü ve evrimci teoriler eleştirilmeye başlandı. Bu teorileri ileri sürenler hiçbir gözlem ve inceleme yapmamıştı, bilgilerin çoğu ise yanlıştı. Sonuç olarak bütün bunlar dinin kökeninin bilimsel araştırmalarla ortaya konamayacağını ispatlamaktadır.
+¶ Tylor'un öğrencisi **Andrew Lang**, Avustralya'daki ilkel kabilelerde animizmin bulunmadığını, buna karşılık Yüce Tanrı inancının her yerde görüldüğünü söyleyerek hocasının teorisine itiraz etmiştir. Benzer itirazlar **Wilhelm Schmidt**'ten de gelmiş, bu araştırmalar evrimci teorilerin güvenilirliğini sarsmıştır. **Evans-Pritchard** ise dine bir başlangıç aramanın yararsız olduğunu ve günümüzde pek çok antropoloğun bunu kabul ettiğini belirtmiştir.
+### Vahiy temelli görüş
+¶ Dinin kaynağını açıklamada yukarıda zikredilenlere karşı bir de **ilkel monoteizm** tezi vardır. Bu teze göre insanoğlunun en eski inancı tek Tanrı itikadıdır.
+- **Wilhelm Schmidt:** Yaptığı çalışmalardan sonra dinin ilk şeklinin tektanrıcılık, yani tevhid olduğunu ileri sürdü.
+- **Max Müller:** Natürizm ile ilişkilendirilse de dinin kaynağını tanrısal ilk vahye dayandırmaya çalıştı. Ona göre din, Tanrı'nın dünyayı yaratması esnasında ilk vahiy ile başladı. Dinin kaynağını dilbilimsel metotlarla vahye dayandırmaya çalışan bu filolog, vahiy temelli görüşün en önemli temsilcisi sayılır.
+- **Geleneksel Hristiyan anlayışı** tanrısal vahiy dini olarak yalnızca Yahudiliği ve Hristiyanlığı kabul eder. **Yahudiliğe göre** ise Tanrı'nın vahyettiği tek geçerli din Yahudiliktir.
+- **İslam bilginlerine göre** dinin kaynağı mutlak surette tanrısal vahiydir; Allah'tır. Hiçbir insan, hatta peygamber kendi başına din kuramaz. Hz. Âdem ile başlayıp Hz. Muhammed'in peygamberliği ile tamamlanan dinin adı İslam'dır. Din, **kaynak açısından Allah'a, tebliğ açısından peygambere, uygulama açısından ümmete** nispet edilir.
+| Görüş | Temsilcileri | Dinin kaynağı
+| Evrimci görüş | Darwin, Spencer, Tylor, Marett, Frazer, Smith, Freud, Durkheim, Bergson | İnsanın biyolojik ve kültürel evrimi; atalara tapınma, animizm, büyü, totemizm
+| Vahiy temelli görüş | Wilhelm Schmidt, Max Müller, İslam bilginleri | İlk vahiy; ilk inanç tektanrıcılık (tevhid)
+* Dinin kaynağı hakkındaki görüşler evrimci ve vahiy temelli olmak üzere ikiye ayrılır.
+* Animizm Tylor'a, büyü Frazer'e, totemizm Smith, Freud ve Durkheim'a, atalara tapınma Spencer'a, kişiliksiz dinamik güç (mana) Marett'e aittir.
+* Wilhelm Schmidt ve Max Müller vahiy temelli görüşü temsil eder; ilkel monoteizm tezine göre insanın en eski inancı tek Tanrı inancıdır.
+* İslam'a göre din kaynak açısından Allah'a, tebliğ açısından peygambere, uygulama açısından ümmete nispet edilir.
+
+## Dinle İlgili Temel Terimler
+: Mana = Melanezya dilinde tabiatüstü gizli bir gücü, saklı bir enerji kaynağını ifade eden kelime.
+: Animizm = Doğada insan ruhuna benzer ruhların bulunduğunu kabul eden dinî düşünce.
+: Fetiş = Manaya sahip olduğuna ve taşıyanlara güç verdiğine inanılan tuhaf şekilli kaba nesneler, muskalar, maskotlar; büyü ve tılsım amaçlı kullanılır.
+: Totem = Kelime olarak işaret, alamet anlamına gelir; genellikle ilkel kabile üyelerinin kendilerine akraba saydıkları, kabilenin atası sayılan, öldürülmesi ve eti yenmesi yasak olan hayvana verilen ad.
+: Natürizm (doğacılık) = Fiziksel evrende görülen, karşılaşılan olguların tanrılaştırılması.
+: Kutsal = Kendisinde özel güçler bulunduğuna inanılan, hayranlık ve korku uyandıran, niteliği tam olarak anlaşılmayan, kendini bazı nesnelerde, ayinlerde ve ritüellerde gösteren güç.
+: Tabu = Dokunulması tehlikeli, yasak ve haram olan şey; örneğin totem hayvanı bir tabudur.
+: Sembol = Bir imajın, bir deneyimin, bir olgunun ya da nesnenin temsili.
+: Şaman = İlkel kabilelerde kendinden geçerek ruhlar âlemine aracılık yapmaya yetenekli sayılan kişi; Müslüman olmayan Türk kabilelerinde kam adı verilir.
+: Şamanizm = Şaman geleneğine sahip inançlar.
+: Ayin = Bir dinin pratiği ile ilgili, özel yer ve belirli zamanlarda uygulanan kurallar ve törenler bütünü.
+: Büyü = Şeytan, cin gibi doğaüstü, görünmeyen gizli güçleri denetim altına almak, kötülüklerinden korunmak veya onların yardımını sağlayarak belli bir amaca ulaşmak için uygulanan işlem ve eylem.
+: Mitos = Eski zamanda olup bitmiş ya da gerçekten olduğuna inanılan kutsal öykü; destan, halk öyküsü, fabl ve masaldan farklıdır.
+### Mitos ve çeşitleri
+¶ Çoğu zaman efsane, destan, halk öyküsü, fabl ve masal ile karıştırılan mitos, yanlışlıkla "eskilerin boş inançları" şeklinde tanımlanır. Mitos türleri şunlardır:
+1. **Köken mitosları:** Bir göreneğin, bir adın nasıl ortaya çıktığını simgesel yolla açıklar.
+2. **Kült mitosları:** Bir ibadetin, ayinin, bayramın ortaya çıkışını ve önemini açıklar.
+3. **Prestij mitosları:** Bir peygamberin veya liderin, halk kahramanının doğuşunu ve yaptığı işleri anlatan hikâyelerdir.
+4. **Kıyamet mitosları:** Dünyanın nasıl son bulacağına dair anlatılardır.
+¶ **Din ile mitos arasındaki ilişki:** Kaynağı vahye dayanan ve insanın mutluluğunu amaçlayan bir kurallar sistemi olan din, insanın yaratılışından gelen bir ihtiyaçtır; ancak asıl yapısını ve amacını koruduğu sürece insana faydalı olur. Tarih içinde dini bu amacından saptıran en önemli etkenlerden biri mitoslardır. Mitos kutsal bir öykü anlatsa da anlatım dili olayların gerçek dışıymış gibi görünmesine yol açar; bu da dine olumsuz bakanların bütün inançları boş inanç anlamında birer mitos saymasına sebep olur. Oysa **dinin kaynağı Tanrı, mitosun kaynağı ise insandır.** C. G. Jung'a göre mitoslar evrensel gerçekliğe sahip yaşam kalıplarıdır ve her insan için anlamlı mesajlar taşır. Mitoslar inanç ve tapınma konusu hâline geldiğinde dinde yozlaşma başlar.
+!! Mitos ile din karıştırılmamalıdır: dinin kaynağı Tanrı, mitosun kaynağı insandır. Mitoslar tapınma konusu hâline geldiğinde dinde yozlaşma başlar.
+* Mana: tabiatüstü gizli güç; animizm: doğada ruhların bulunduğu inancı; totem: kabilenin atası sayılan, öldürülmesi ve eti yenmesi yasak hayvan; tabu: dokunulması yasak şey.
+* Mitos türleri: köken, kült, prestij ve kıyamet mitosları.
+* Müslüman olmayan Türk kabilelerinde şamana kam denir.
+
+## Dinler, Mezhepler ve Kültler
+¶ Birçok inanç sistemi, tarihte ortaya çıkışından ya da vazedilişinden sonra geçen süreçte çeşitli değişimler yaşamıştır. Bu değişimler bazen o inanç sistemine bağlı olan kişilerin dinin inanç ve ibadetlerine yönelik algılamalarında oluşan farklı yorumlamalara bağlı **iç etkenlerle** ilişkili olmuştur. Bazen de bir inanç sisteminin diğer inanç sistemleriyle karşılaşması ve zamanla onlardan etkilenmesi şeklinde **dış etkenlere** bağlı olarak bu değişim gerçekleşmiştir. Hangi bağlamda olursa olsun dinî inanç ve değerlerin farklı anlaşılıp yorumlanması mezhepleşme hareketlerini beraberinde getirmiştir.
+¶ Mezhepler, yapıları itibarıyla **itikadi, fıkhi ve siyasi** olmak üzere üç ana kategoride incelenebilir. Mezhep hareketleri bir başka açıdan **ortodoksi ve heterodoksi** ayrışması şeklinde kendisini gösterir. Ortodoksi-heterodoksi ayrımı farklı dinsel gelenekleri değil, belirli bir gelenek içerisindeki farklılaşmayı ifade etmektedir. Hristiyanlık tarihinde bir dönemde ortodoksi kapsamında görülen bir kişi ya da öğretinin bir başka dönemde heretik olarak ilan edildiği bilinmektedir. Heterodoksal akımların az ya da çok oluşunda dinlerin kaynaklarının ve öğretilerinin yapısı önemli rol oynamaktadır.
+: Kült = Genel olarak belirli bir varlık ya da obje ile ilgili inanç ve ibadet anlayışları; özel anlamda ezoterizmi ve komün toplum (cemaat) anlayışını temel edinen, içe dönük ve gizemci akımlar.
+¶ Kültler, içe dönük cemaat anlayışıyla ve gizemcilikleriyle diğer din mensuplarından ayrılır. Örneğin son dönemlerde Batı dünyasında sayıları hızla artan çeşitli **Neo-Gnostik gruplar** bu çerçevede değerlendirilebilir. Ayrıca müstakil bir inanç sistemi ve ibadet anlayışını geliştirip temsil etmekten öte, kurulu yaygın dinsel geleneklere ve sosyal değerlere karşı bir anarşizmi, başkaldırıyı temsil eden, bütün tutum ve tavırlarını buna göre oluşturan ve bu bağlamda bazen nefret, şiddet ve teröre yer veren hareketler de kült kapsamında sayılabilir. 20. yüzyıl ortalarından itibaren Batı'da yayılan **satanizm**i bu bağlamda değerlendirmek mümkündür.
+### Çeşitli Tanrı düşünceleri
+¶ Bütün dinsel inançların temelini oluşturan ve genellikle de aşkın bir varlığa/varlıklara inanma şeklinde tezahür eden üstün güç ya da güçlere yönelik inanışlar dinlerin en temel özelliklerindendir. İnsanın aşkın bir varlığa ya da varlıklara inanmasının temelleri çeşitli açılardan açıklanabilir. İnsanın acziyeti, pişmanlığı, himaye arzusu her şeye egemen aşkın bir varlığa imanı zorunlu kılmaktadır.
+¶ Üstün güç/güçler metafizik bağlamdaki ilahi bir varlık ya da varlıklar olabileceği gibi, yaşanılan evrene ait herhangi bir obje, nesne, şahıs ya da evrensel düzlemde etkili olduğuna inanılan bir ilke de olabilir. Yarı tanrısal ve ruhsal varlıklar, ata ruhları ve benzeri doğaüstü unsurlar da üstün varlıklar olarak tazim görebilir. Ayrıca Çin dinsel geleneklerinde yer verilen **Yin-Yang** prensibi ve Hint dinlerinde önemli bir yer tutan **Karma (Dharma)** doktrini gibi tanrısal güce sahip bir evrensel sistem de her şeyi kuşatan üstün bir güç olarak karşımıza çıkabilir.
+- **Teizm:** Tanrı ya da tanrıların olağanüstü güçler olarak algılandığı geleneklerdir. Bunlardan **monoteist** ya da tektanrıcı dinler bir Tanrı varlığını ön plana çıkarır.
+- **Düalist ve politeist dinler:** Düalist dinlerde genelde iyilik ve kötülük tanrısı anlayışı varken politeist dinlerde iyi ve kötüyü temsil eden sayısız tanrı anlayışı mevcuttur.
+- Âlemi yaratan ve yöneten bir Tanrı anlayışına sahip dinler olduğu gibi, âlemi yaratıp kendi hâline bırakan, kâinattan elini çekmiş ve insanı aklıyla baş başa bırakmış Tanrı anlayışındaki (**deist**) dinler de vardır.
+¶ Tanrı'nın sıfatları konusunda da dinler arasında farklı anlayışlar vardır. Çoktanrıcı dinlerde tanrı insan şeklinde düşünülürken tektanrıcı dinlerde Tanrı ile ilgili mecazi tanımlamalara yer verilir. Bazı inanç sistemleri ise Tanrı'nın hiçbir şekilde olumlu nitelemelerle tanımlanamayacağını, ancak olumsuz niteliklerden tenzih etmek suretiyle Tanrı hakkında konuşulabileceğini belirtir.
+* Mezhepler itikadi, fıkhi ve siyasi olmak üzere üç kategoride incelenebilir; ortodoksi-heterodoksi ayrımı bir dinin içindeki farklılaşmayı ifade eder.
+* Kült, ezoterizm ve komün cemaat anlayışına dayanan içe dönük, gizemci akımdır; Neo-Gnostik gruplar ve satanizm örnek gösterilir.
+
+## Dinlerin İsimleri ve Tasnifi
+### Dinlerin isimleri
+¶ Dinler genellikle kurucuları, mensupları, mahiyet ve muhtevaları gibi özelliklerini yansıtan bir veya birkaç isimle anılır. Eski millî dinler, mensupları olan kavimlerin adlarıyla anılmıştır. Günümüzde yaşayan dinlerin isimleri genellikle kutsal kitaplarda yer alan veya kurucularına verilen isimler olmayıp sonradan düşünülmüş ve konulmuştur. **Adı kurucusu (Allah) tarafından tespit edilip mukaddes kitabında zikredilen tek din İslam'dır.** Bu isim Kur'an-ı Kerim'de birden fazla yerde zikredilmektedir. Hristiyanların dinine Hristiyanlık adını Hz. İsa vermediği gibi, Yahudilerin dinine de Yahudilik adı Hz. Musa tarafından verilmemiştir.
+### Tasnif ölçütleri
+¶ Dinlerle ilgili yapılan tasniflerde, dinin kendisinden hareketle yapılan tasniflerle tasnifi yapan kişinin dine yönelik algılamalarının etkili olduğu görülmektedir. Temel özellikler, dış şekiller, coğrafi bölgeler, konuşulan diller, ırklar, misyoner olup olmama gibi kıstaslar belirlenerek tasnifler yapılmıştır.
+- **Pozitivist tasnif:** Geçtiğimiz yüzyılda yaygın bir söylem olarak etkisini hemen her alanda hissettiren pozitivist paradigma, kendi evrimci anlayışı doğrultusunda dinleri **"ilkel dinler" ve "gelişmiş dinler"** şeklinde iki ana grupta toplamıştır.
+- **Din merkezli tasnif:** Her din mensubu kendi inanç ve değerlerini merkeze koyarak bir din tasnifi yapmaya çalışmıştır. Bu tür tasniflerde dinin doğru-yanlış ya da hak-batıl anlayışları etkili olmaktadır.
+- **Nesnel tasnif:** Dinler daha nesnel bir yaklaşımla temsil ettiği mesajın evrenselliği, Tanrı düşüncesi, vahiy geleneğine yer verip vermemesi, merkezî kavram ve değerleri, yaşayan bir gelenek olup olmaması ya da yaşadığı coğrafi alanlar gibi çeşitli özellikleri dikkate alınarak sınıflanabilir.
+¶ Öyle millî dinler vardır ki tarih içerisinde zaman zaman dinin evrensel planda yayılmasına yer vermiş, dolayısıyla evrensel bir din karakteri göstermiştir. Örneğin Yahudilik genelde millî bir din olarak tanımlanır. Ancak Yahudilik tarihinde bazı Türk boylarının, Afrikalı siyahilerin, Hintlilerin ve benzeri İsrailoğulları dışındaki halkların Yahudi oldukları bilinmektedir. Yine dinler;
+- İnanılan Tanrı'nın tekliği ya da çokluğu açısından **monoteist, düalist, henoteist ve politeist** dinler,
+- Tanrı'nın bilinip kavranması açısından **agnostik ve gnostik** dinler,
+- İnanılan Tanrı'nın evrenle ve insanla ilişkileri açısından **panteist, deist** dinler gibi kimi sınıflamalara tabi tutulmaktadır.
+### Başlıca tasnifler
+¶ İslam âlimlerinin dinler tasnifi temelde Kur'an'a dayanır. Bazı âyetlerde İslam için "Allah katındaki din", "dosdoğru din", "hak din" tabirleri yer alırken bu son âyetlerde bütün dinlerden, Âl-i İmrân sûresinin 85. âyetinde de İslam'dan başka dinden söz edildiği, böylece İslam dışındaki inanç sistemlerine de din denildiği görülür. Buna göre kaynağının ilahi olması ve orijinalitesini koruması sebebiyle İslam hak dindir. **Şehristânî**'nin yaptığı ayırım da **ilahi (vahye dayanan) dinler – batıl dinler** tasnifini hatırlatmaktadır.
+| Tasnifi yapan / ölçüt | Tasnif
+| Joachim Wach | Kurucusu olan dinler – geleneksel dinler
+| Annemarie Schimmel | İlkel dinler – millî dinler – dünya dinleri
+| Ulûhiyyetin farkında olma ve ona cevap tarzı | Sakramental – profetik – mistik dinler
+| Coğrafya | Ortadoğu (Sâmî) grubu – Hint grubu – Çin-Japon grubu
+| Yaşayan dinler esas alınarak | İlkel kabile dinleri – millî dinler – ilahi dinler
+: Millî dinler = Genellikle bir kurucusundan söz edilmeyen, sadece bir millete mahsus olan geleneksel yapıdaki dinler.
+¶ **Sakramental – profetik – mistik tasnifi:** Dinler sakramental (dinî ayin ve törene dayanan), profetik (peygambere dayanan) ve mistik (tasavvufi) şeklinde üçe ayrılır. Bu ayırım, ulûhiyyetin farkında olma ve ona cevap tarzı göz önünde bulundurularak yapılmıştır.
+| Tür | Dinler
+| Mistik | Budizm, felsefi Hinduizm (ağırlıklı olarak)
+| Profetik | Yahudilik, İslam, Konfüçyüsçülük (asıl olarak); Hristiyanlık genelde profetiktir, bu nitelendirmeye en uygun kolu Protestanlıktır
+| Sakramental | Bütün çok tanrılı ve ilkel kabilelere ait dinler ile bir halk dini olan Hinduizm (geniş ölçüde); Katolik Hristiyanlık daha fazla sakramentalliğe yöneliktir
+! Hristiyanlığın üç büyük kolu bu tasnifte farklı yerlere düşer: Protestanlık profetikliğe, Katoliklik sakramentalliğe, Ortodoksluk ise mistikliğe yöneliktir.
+¶ **Coğrafi tasnif:** Dinlerin tasnifinde coğrafi durumu ön plana çıkararak büyük dinler için üç bölge tespit edenler de vardır:
+| Bölge | Dinler
+| Ortadoğu veya Sâmî grubu | Yahudilik, Hristiyanlık, İslam
+| Hint grubu | Hinduizm, Budizm, Caynizm (Jainizm)
+| Çin-Japon grubu | Konfüçyüsçülük, Taoizm, Şintoizm
+¶ **Bu dersin esas aldığı tasnif:** Günümüzde yaşayan dinler esas alınarak dinler **ilkel kabile dinleri, millî dinler ve ilahi dinler** şeklinde üçe ayrılabilir. Millî dinler (Uzakdoğu dinleri veya pagan inançları) Hint dinleri, Çin dinleri, İran dinleri ve geleneksel Türk inançlarını; ilahi dinler ise Yahudilik, Hristiyanlık, Sâbiîlik ve İslâmiyet'i kapsar.
+! Bütün dinlerde dikkat çeken husus şudur: İslam'daki gibi saf bir tek Tanrı anlayışını koruyamamış olsalar da tek Tanrı inancından tamamen vazgeçememişlerdir. Yahudilikteki tek Tanrı millîleştirilip Yahudilere hasredilmiş ve insani sıfatlarla nitelendirilmiştir. Hristiyanlıktaki üçleme (teslis) tek Tanrı şeklinde yorumlanmış, Hz. İsa tanrılaştırılmış, Tanrı da insani niteliklerle nitelendirilmiştir.
+* Adı kurucusu (Allah) tarafından konulup kutsal kitabında geçen tek din İslam'dır.
+* Wach: kurucusu olan – geleneksel; Schimmel: ilkel – millî – dünya dinleri.
+* Sakramental – profetik – mistik tasnifinde Budizm mistik; Yahudilik, İslam ve Konfüçyüsçülük profetik; çok tanrılı ve ilkel dinler ile halk Hinduizmi sakramentaldir.
+* Coğrafi tasnif: Sâmî grubu (Yahudilik, Hristiyanlık, İslam), Hint grubu (Hinduizm, Budizm, Caynizm), Çin-Japon grubu (Konfüçyüsçülük, Taoizm, Şintoizm).
+* Yaşayan dinler esas alındığında: ilkel kabile dinleri, millî dinler, ilahi dinler.
+
+## İlkel Kabile Dinleri
+¶ İlkel kabile dinlerine mensup olanlar **dünya nüfusunun yaklaşık %5**'ini oluşturur. Bu dinlerde belli bir sistem yoktur, ancak ortak kavramlar vardır. Başlıca örnekleri şunlardır:
+| Topluluk | Yaşadığı yer | Dikkat çeken özelliği
+| Dinka | Güney Sudan | —
+| Ainu | Japonya'nın kuzeyindeki adalar | Ahirete ve büyük hesap gününe (mahkeme-i kübrâ) inanırlar
+| Maori | Güney Pasifik Okyanusu adaları (Yeni Zelanda yerlileri) | Misafirin önüne bıçak konur; sapını kendine çeviren düşmanlık, karşıya çeviren dostluk niyetini gösterir; dostlar burun buruna "hongi" selamı verir
+| Ga | Gana'nın başkenti yakınları | —
+| Nambalar | Güneybatı Pasifik'te Malekula adaları | Adlarını avret yerini örten püsküle (namba) borçludurlar; zinayı haram sayar, sünnet olurlar
+¶ İlkel kabile dinlerinin ortak kavramları şunlardır:
+| Kavram | Anlamı
+| Yüce Tanrı | Yaratıcı
+| Mana | Tabiatüstü, görünmeyen güç
+| Fetiş | Bu güce sahip olduğuna inanılan yapılmış nesneler (taş, zincir, muska vb.)
+| Ayin | Dinî tören
+| Tabu | Haram, yasak
+| Totem | Alamet olarak kullanılan hayvan, bitki veya cansız şekil
+| Şaman | Ruhlar âlemine aracılık yapabilen kişi
+| Büyü | Tabiatüstü güçlerin yardımıyla bir gayeye ulaşmak; büyüde büyüklenme ve insanları kendine döndürme amacı vardır
+| Efsane | Mitoloji
+* İlkel kabile dinlerine mensup olanlar dünya nüfusunun yaklaşık %5'idir; belli bir sistemleri yoktur, ortak kavramları vardır.
+* Örnekler: Dinka (Sudan), Ainu (Japonya; ahirete inanır), Maori (Yeni Zelanda), Ga (Gana), Nambalar (Malekula; zinayı haram sayar, sünnet olur).

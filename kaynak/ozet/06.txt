@@ -1,0 +1,99 @@
+# İran Dinleri: Zerdüştlük (Mecûsîlik) ve Maniheizm
+## Mecûsîlik: Adlandırma ve Zerdüşt
+| Görüş | Zerdüşt'ün yaşadığı dönem | Dayanağı
+| Eski Yunan kaynakları | Milattan birkaç bin yıl önce; Truva savaşından (bazılarına göre Eflatun'dan) 6000 yıl önce | —
+| Dilbilimciler (modern çalışmaların ilk varsayımı) | MÖ 1600-1400 veya MÖ 1200-1000 civarı; "MÖ binli yıllar" | Gathalar ile Vedalar arasındaki dil benzerlikleri
+| Geleneksel / Sasani tarih yazımı (daha çok itibar edilen) | MÖ VII-VI. yüzyıl (MÖ 628-551); Büyük İskender'in İran seferinden (MÖ 330) 258 yıl önce, Pers İmparatorluğu kurulmadan kısa süre önce | Zerdüşt'ün dinini kabul eden Kral Viştasp'ın I. Darius'un babası sayılması
+- Mecûsîlik Zoroastrianizm, Zerdüştîlik, Mazdeizm ve ateşperestlik adlarıyla da anılır; Kur'an'da yalnızca Hac 22/17'de ismen geçer.
+- Mecûsî kelimesi magu-pati / Mecuş'tan gelir; din adamına Mobed denir. Hindistan'a göç edenlere Parsi, İran'dakilere Gabar denir.
+- Zoroaster "güzel develere sahip olan" anlamındaki Zarathuştra'nın Yunanca şeklidir; Zerdüşt yarı mitolojik bir karakterdir.
+- Zerdüşt otuz yaşında Vohu Manah (Behmen) meleğiyle karşılaşıp vahiy almış, Kral Viştasp'ı dinine kazanmıştır.
+## Tarihsel Gelişim
+| Dönem | Zaman | Ayırıcı özelliği
+| I | Zerdüşt'le başlayan dönem | Gathalara bağlı tek tanrıcılık (Ahura Mazda)
+| II | Darius sonrası – MS 3. yy'ın ilk yarısı | Mazdaizm; Helenistik etkiyle senkretizme kayış
+| III | Sasaniler (226-651) | Resmî din (272, Kartir); düalizmin sistemleşmesi; sözlü geleneğin yazıya geçirilmesi
+| IV | Sasanilerin yıkılışından günümüze | Gerileme; zimmî statüsü; Hindistan'a göç (Parsiler)
+- Mecûsîlik dört dönemde incelenir: Zerdüşt dönemi (tek tanrıcı), Darius sonrası (Mazdaizm, senkretizm), Sasaniler (düalizm, resmî din), İslam sonrası (gerileme).
+- Mecûsîlik 272'de başrahip Kartir'in çabasıyla Sasanilerin resmî dini olmuştur.
+- Hz. Peygamber Mecûsîlere kadınlarıyla evlenmemek ve kestiklerini yememek şartıyla Ehl-i kitap muamelesi yapılmasını istemiş, cizyeye bağlamıştır.
+- Kitab-ı Mukaddes'te Cyrus "çobanım, mesihim" diye anılır.
+## Kutsal Metinler
+: Avesta = Mecûsîliğin kutsal kitabı; eski Farsçada Upastavaka, Orta Farsçada Abestag; kelime anlamı "asıl doktrin ve gelenek".
+: Gatha = Avesta dilinde ve Sanskritçede ilahi şiir veya ezgi anlamına gelen "gat" ile çoğul eki "ha"dan oluşan; Zerdüşt'ün öz ilahileri (mantraları) kabul edilen metinler.
+: Zend = Yorum, açıklama ve beyan anlamına gelen; Sasaniler ve ilk İslami dönemde Mecûsî rahiplerince Pehlevice yazılan, Avesta'nın yorumu niteliğindeki metinler.
+| Bölüm | Anlamı | İçeriği
+| Yesna | Kurban sunmak, tapınmak, ibadet etmek | Avesta'nın ilk kitabı; eski Avesta diyalektiği; 72 bölüm (hat); Zerdüşt'e atfedilen Gathalar burada yer alır; Tanrı düşüncesinden kozmoloji ve eskatolojiye birçok konu
+| Yeşt | Tanrılara yakarış | İkinci kitap; Yeni Avesta diyalektiği; 21 bölüm; Zerdüşt sonrası değişen Tanrı düşüncesini yansıtır
+| Vendidad | Divlere karşı savaşma ve onlardan kaçınma yolları | Avesta'nın yasa kitabı; bir Mecûsînin gündelik hayatını sabahtan akşama, doğumdan ölüme düzenler
+| Horde Avesta (Küçük Avesta) | — | Dördüncü kitap; ilk üç kitaptan yararlanılarak oluşturulan gündelik dua ve ibadet metinleri; din adamının el kitabı; 19. yüzyıldan sonra yerel dillere çevrilmiştir
+| Visperad | Bütün zamanlar / mevsimler | Son kitap; dinî günlerde ve Gahanbar denilen altı bayramda okunan dualar (liturji metni)
+- Avesta beş bölümdür: Yesna (72 bölüm, Gathaları içerir), Yeşt (tanrılara yakarış), Vendidad (yasa kitabı), Horde Avesta (Küçük Avesta, gündelik dualar), Visperad (bayram duaları).
+- Gathalar Zerdüşt'e atfedilen, Yesna içindeki ilahilerdir.
+- Geleneğe göre orijinal Avesta 12.000 öküz derisine altın mürekkeple yazılmış, İskender'in istilasında yanmıştır; mevcut metin MS 4. yüzyıldan önceye gitmez.
+- Zend Avesta'nın Pehlevice yorumlarıdır: Bundahişn (yaratılış), Denkard, Arda Virafname (cennet-cehennem).
+## Teoloji: Ahura Mazda ve Düalizm
+: Ameşa Spentalar = Ahura Mazda ile insan arasındaki ilişkiyi sağlayan, Tanrı'nın niteliklerini temsil eden altı kutsal varlık: Vohu Manah (iyi düşünce), Aşa Vahişta (doğruluk), Kşatra Vairya (hâkimiyet), Spenta Armaiti (kutsal itaat), Haurvatat (sağlık), Ameretat (ölümsüzlük).
+: Yazatalar = Mecûsîlikte tapınmaya değer görülen varlıklar; doğa güçlerinin ve ahlaki erdemlerin koruyucu ruhları.
+: Zürvan = Mecûsî geleneğinde zamanın kaynağı olduğuna inanılan ulûhiyet; Zürvanizm'e göre Ohrmazd ile Ehrimen onun yarattığı iki kardeştir.
+| Dönem | Tanrı anlayışı
+| Zerdüşt (Gathalar) | Kadir-i mutlak tek Tanrı Ahura Mazda; ahlaki düalizm; "ikiz ruh" ifadesi tek tanrıcılığı şüpheli kılar
+| Zerdüşt sonrası (Avesta, Yeşt) | Ahura Mazda yalnızca iyinin yaratıcısı; Mitra, Anahita gibi kadim ilahlar geri döner
+| Zürvanizm | Monist yorum: Ohrmazd ve Ehrimen, Zürvan'ın (zaman) iki oğlu
+| Sasaniler (Zend, Bundahişn) | Sistemleşmiş düalizm: yaratılmamış iyi (Ohrmazd) ve kötü (Ehrimen) iki ilke
+- Ahura Mazda "hikmetin yüce efendisi"dir; Zerdüşt onu ışıkla sembolleştirmiştir. Kötülüğün temsilcisi Angra Mainyu (Ehrimen)'dir.
+- Ameşa Spentalar Tanrı'nın niteliklerini temsil eden altı kutsal varlıktır; Yazatalar tapınmaya değer varlıklardır; kötü ruhlara Daeva denir.
+- Zürvanizm'e göre Ohrmazd ve Ehrimen, zamanın kaynağı Zürvan'ın iki oğludur (monist, heretik akım).
+- Sistemleşmiş düalizm Sasaniler döneminde ve Bundahişn'de görülür.
+- İlk prototip insan Gayomart, ilk insan çifti Maşye ile Maşyâna'dır; yaratma önce menog (ruhsal), sonra getîk (maddi) olarak olmuştur.
+- Mecûsî düalizmi ahlakidir; kâinat kötü değildir.
+## Kurtarıcı İnancı ve Ahiret
+: Saoşyant = Mecûsîlikte ahir zamanda Zerdüşt'ün soyundan bir bakireden doğacağına ve kötülüğü tamamen ortadan kaldıracağına inanılan kurtarıcı (mehdi).
+- Dünya 12.000 yıllık dört devirdir; Zerdüşt sonuncusunda gönderilmiştir ve kendisini Manthra (peygamber) olarak tanımlar; peygamberliğin devam edeceğine inanılır.
+- Kurtarıcı Saoşyant, Zerdüşt'ün soyundan bir bakireden Kasaoya gölünde doğacaktır; Zend'e göre Zerdüşt'ün üç oğlu Uşedar, Uşedarmah ve Saoşyant'tır.
+- Ruh üç gün cesedin yanında kalır, dördüncü gün Çinvat Köprüsü'nde Mitra, Sraoşa ve Raşnu tarafından yargılanır; köprü iyiler için genişler, kötüler için kılıç gibi daralır.
+- Cennet Şarkı Evi (Garo Demana), cehennem Yalan Evi (Druj Demana)'dır; cehennem arınma yeridir, ebedî değildir.
+- Fravaşi öğretisi: her canlının ilahi âlemde bir sureti/eşi vardır.
+- Kıyamette erimiş metal nehri iyilere ılık süt gibi gelir, kötüleri temizler.
+## Ahlak, Ateş Kültü ve İbadetler
+| İyi (Aşavan'ın yolu) | Kötü (Drugvent'in yolu)
+| İyi düşünce (humata) | Kötü düşünce (duşmata)
+| İyi söz (hukhta) | Kötü söz (duzhukhta)
+| İyi davranış (hvarşta) | Kötü davranış (duzhvarşta)
+- Mecûsî ahlakının özü: iyi düşünce (humata), iyi söz (hukhta), iyi davranış (hvarşta).
+- Ateş Aşa Vahişta'nın koruduğu saf ve iyi bir varlıktır; tapınma objesi değil ilahi saflığın sembolüdür, bu yüzden "ateşperest" adı gerçeği yansıtmaz.
+- Günde beş vakit güneşe, ışığa veya ateşe dönerek dua edilir; öncesinde abdeste benzer temizlik yapılır.
+- Dine giriş töreni Navcot (Sudreh-puşi ve Kusti)'dir: 15 yaşında sudreh giydirilir, 72 boğumlu kutsal kuşak Kusti bağlanır.
+- Altı Gahanbar bayramı ve en önemlisi Nevruz (21 Mart, ateşin yaratılması, Aşa Vahişta); hasat bayramı Mehregan.
+- Haoma ölümsüzlük kazandırdığına inanılan kutsal içecektir; Zerdüşt kanlı kurban yerine onu kullanmıştır.
+## Din Adamları, Mabet ve Cenaze
+| Ateş | Derecesi | Özelliği
+| Ataş Bahram (Vahram) | En kutsal, en yüce | Tapınakta 24 saat yakılı tutulur; yalnızca rahipler dokunabilir
+| Ataş Adaran | İkinci derecede kutsal | Tapınak ateşi; yalnızca rahipler dokunabilir
+| Ataş Dadgah | Üçüncü derece | Tapınakların yanı sıra evlerde de tutulabilir
+- Mecûsî rahipleri: Meci (Magi), Erbad, Mobad (ateş tapınağının baş rahibi), Bagnapad; en üst makam mobedi mobedan, teolog hirbed. Rahiplik babadan oğula geçer, rahip rengi beyazdır.
+- Mecûsî tapınağı Ateşgede, Parsi tapınağı Dar-ı Mihr (Agyari)'dir.
+- Üç kutsal ateş: Ataş Bahram (en kutsal, 24 saat yanar), Ataş Adaran, Ataş Dadgah (evlerde de tutulabilir).
+- Ceset kirli sayılır (Druj Nasu); toprağa, suya, ateşe verilmez; Dakhma (Sessizlik Kulesi)'de kuşlara bırakılır. Ceset taşıyanlar dokuz günlük Bareşnom ayiniyle arınır.
+## Zerdüştlükten Doğan Gruplar ve Günümüzde Mecûsîler
+- Zerdüştlükten doğan gruplar: Mitraizm (Güneş Tanrısı Mitra; Roma'da yayıldı, pazar günü ve ekmek-şarap ile Hristiyanlığı etkiledi), Mecûsîlik/Zürvanizm, Parsilik.
+- Parsi "İranlı" demektir; Hindistan'a göç eden Mecûsîlerdir; Hinduizm'den etkilenmemiş tutucu bir toplumdur.
+- Günümüzde Mecûsîlerin sayısı 125-150 bin civarıdır; İran'da yaklaşık 20 bin (Tahran, Kirman, Yezd), Hindistan'da yaklaşık 70 bin.
+## Maniheizm
+| Mani'ye atfedilen eser | İçeriği
+| Hayat İncili | Aramice; Mani'nin Tanrı tarafından görevlendirildiğini anlatır; Mani hayattayken tercüme edilmiştir
+| Hayat Hazinesi | Süryanice; ışık güçlerinin çatışmasından bahseder, kötülük problemini inceler
+| Şapuragan | Tanrı tasavvurundan insana birçok konuyu inceler; Mani kendisinin peygamberlerin mührü ve Mecûsîlik ile Hristiyanlıkta beklenen kurtarıcı olduğunu söyler; Turfan'da bulunmuştur
+| Sırlar Kitabı | Önceki önemli şahsiyetlerden ve yalancı peygamberlerden söz eder; son yargı ve ahiret hakkında bilgi verir
+| Pragmateia | "Efsaneler"; Süryanice; dünyanın ilk evrelerine dair efsaneler
+| Devler Kitabı | Süryanice; Partların isteğiyle yazılmış; mitolojik kavramlarla yeni efsaneler üretir, Mani'yi merkeze koyar; Yahudi ezoterik edebiyatından etkilenmiştir
+| Mektuplar | Mani'nin misyonerlik ziyaretlerini anlatan 72 mektup; Berlin ve Varşova kütüphanelerinde bulunur
+| İlahiler ve Dualar | Kıptice
+- Maniheizm MS III. yüzyılda Mani'nin kurduğu, Zerdüşt düalizmi, Babil folkloru, Budist ahlakı ve Hristiyan unsurlarının bileşimi olan gnostik bir dindir; günümüzde mensubu yoktur.
+- Mani 12 yaşında "ikizim" dediği varlıktan ilk vizyonunu almış, Elkesai mezhebinden ayrılmış; I. Şapur'a ithafen Şapuragan'ı yazmış; I. Behram döneminde 276'da öldürülmüştür.
+- Mani kendisini Mecûsîlerin beklediği kurtarıcı, Budistlerin Maitreya'sı ve Hristiyanların Paraklit'i olarak tanıtmıştır.
+- 762'de Bögü Han döneminde Uygurların devlet dini olmuştur; Uygurlar Şamanizm → Maniheizm → Budizm sırasını izlemiştir.
+- Maniheizm'de iki ezelî ilke vardır: Işık Kralı (kuzey, 12 aeon) ve Karanlık (güney, beş âlem: duman, rüzgâr, karanlık, acı su, ateş).
+- Toplum Seçkinler ve Dinleyiciler olarak ikiye ayrılır; seçkinlere evlilik, et ve şarap yasaktır; üç mühür: el, ağız, bel/düşünce. Dinleyiciler On Emir'den sorumludur.
+- Günde dört vakit dua (gündüz güneşe, gece aya); pazar haftalık ibadet ve oruç günüdür; en önemli bayram Bema'dır.
+- Maniheizm İslam dünyasında "zındık" nitelemesine yol açmıştır; İbnü'n-Nedîm ve Bîrûnî onlara "sıddıkûn" demiştir.

@@ -1,0 +1,60 @@
+# Sabiilik
+## Sabiiliğin Tanımı ve Tarihi
+: Sabiî = Sabiilerin dili Mandencedeki "sabaa" (vaftiz olmak, suya dalmak, yıkanmak) kökünden gelen ad; Sabiilerin en belirgin özelliği olan akarsuya dalıp çıkarak vaftiz olmayı ifade eder.
+: Gnostisizm = Gizemli, kutsal bilgiyle (gnosis) kurtuluşa ermeyi amaçlayan, birçok dinden etkilenerek gelişmiş teolojik akım.
+| Ad | Anlamı
+| Sabiî | Vaftiz olan, suya dalan (Mandence sabaa)
+| Mugtesile | Arapların verdiği ad: suya dalanlar, yıkananlar
+| Subba / Subbî | Arap toplumunda kullanılan ad
+| Manden (Mandenler) | Kendi dillerinde: arif, bilenler
+| Nasura | Kutsal inancı koruyanlar, dinî yükümlülükleri gözetenler
+- Sabiilik hâlâ mensubu olan, kapalı ve gizliliği koruyan bir Mezopotamya dinidir.
+- Sabiî adı Mandence "sabaa" (vaftiz olmak, suya dalmak) kökündendir; Araplar onlara mugtesile (suya dalanlar), Subba der; kendilerine Manden (bilenler) ve Nasura (kutsal inancı koruyanlar) derler.
+- Sabiilik gnostik bir gelenektir; "Sabiî olunmaz, doğulur" inancı vardır.
+- Âdem'i dinin kurucusu sayarlar; tarih sahnesine MS I. asır başında, Filistin-Ürdün bölgesindeki heterodoks Yahudi akımları arasında çıktılar.
+- Hz. Yahya'yı en büyük önder ve "ışık peygamberi" sayarlar; Yahya Herod Antipas tarafından başı kesilerek öldürüldü, taraftarları Kuzey Mezopotamya'ya kaçtı.
+- İslam döneminde Ehl-i kitap sayılıp zimmî statüsü aldılar; bugün 60-70 bin kişi tahmin edilir (üçte ikisi Irak ve İran'da); yabancıları dinlerine kabul etmezler.
+## Kutsal Metinler
+| Metin | İçeriği
+| Ginza ("hazine") | "Âdem'in Kitabı" da denir; yaklaşık 600 sayfa; dualar, teoloji, mitoloji, ölüm ve ölüm sonrası hayat. **Sağ Ginza** (ilahiyat ve mitoloji) ve **Sol Ginza** (ruh ve ışık âlemine yükseliş) diye ikiye ayrılır. Sabii geleneğinin en önemli metnidir
+| Draşia d Yahya | Hz. Yahya'nın hayatını konu edinir; onun Kudüs'e ineceğini kabul eden bir kurtarıcı fikri içerir. Hz. Muhammed'den bahsetmesi bu bölümün İslam döneminde yazıldığını gösterir
+| Qolasta ("övgü, koleksiyon") | Gündelik yaşamda başvurulan ibadet ve dua metinleri; temel ibadet olan vaftizle ilgili bilgiler
+| Divan metinleri | Kozmolojik ve mitolojik olaylar: Divan Abatur (ruhun ölümden sonra ışık âlemine yükselişi), Divan Haran Gawaita (tarihî şahsiyetler), Divan Nahravata (nehir ve dağların mitolojik öyküleri)
+| Ezoterik ve astrolojik metinler | Yalnız rahiplerin kullandığı metinler: "Bin On İki Soru" (Alf Trisar Şuialia), "Burçlar Kitabı" (Sfar Malvaşia; doğum, ölüm, evlenme gibi olayların bilgisi)
+| Sır metinleri | Kâse, çömlek ve metal parçaları üzerine yazılmış, hastalık, bela, büyü ve sihirden korunmak için muska ve sihir içerikli, İslam öncesine tarihlenen metinler; Güney Mezopotamya kazılarında çıkarılmıştır
+- Sabii kutsal metinleri Aramicenin lehçesi Mandence ile yazılmıştır.
+- En önemli metin Ginza'dır ("hazine", "Âdem'in Kitabı", ~600 sayfa); Sağ Ginza ve Sol Ginza diye ikiye ayrılır.
+- Draşia d Yahya Hz. Yahya'nın hayatını anlatır; Qolasta ibadet ve dua metinleridir; Divan metinleri mitolojiktir; ezoterik ve astrolojik metinler yalnız rahiplere aittir; sır metinleri muska ve sihir içerir.
+## Sabiiliğin Gnostik Teolojisi
+: Demiurg = Gnostik geleneklerde dünyayı yaratan aracı tanrı; Sabiilikte Ptahil.
+| Âlem | Başındaki varlık | Özellikleri
+| Işık âlemi | **Malka d Nhura** (Işık Kralı); "yüce hayat, kudretli ruh, yüceliğin efendisi" | Kuzeydedir, kendi içinde üçe ayrılır; eksiklik ve kusurdan uzak, her şeyi bilen, iyi olan her şeyi yaratan iyi tanrı; esası "Hayat" ilkesidir; hayat suyu
+| Karanlık âlemi | **Malka d Hşuka** (Karanlıklar Kralı); "Ur, büyük canavar" | Güneydedir; yokluk, eksiklik ve düzensizliği sembolize eden kaos veya "kara su"dan oluşur; devler, şeytanlar, kötü ruhlar ve canavarlar onun yardımcılarıdır
+- Sabiilikte gnostik bir düalizm hâkimdir: kuzeyde Işık âlemi (Malka d Nhura, Işık Kralı, iyi tanrı), güneyde Karanlık âlemi (Malka d Hşuka, Karanlıklar Kralı, "Ur").
+- İki âlem ezelî ve ebedîdir; sonunda karanlık yok edilmez, kendi âlemine hapsedilir.
+- Dünyayı aracı tanrı (demiurg) Ptahil yaratmıştır; dünya yedi gezegen ve on iki burçla kuşatılmıştır.
+- Âdem'in bedenini Ptahil yaptı, ruhu Işık Kralı gönderdi; Manda d Hiia ona kutsal bilgiyi (gnosis) öğretti.
+- Beden dünyaya aittir, kurtuluş yalnız ruha mahsustur ve kutsal bilgiyle, doğru ibadetle olur.
+- Gerçek peygamberler Âdem, Şit ve Yahya; İbrahim, Musa ve İsa sahte peygamber (Nbiha d Kadba) sayılır.
+- Kurtarıcı Praşai Siva ("son savaşçı, son kral"); ruhlar Abatur'un terazisinde tartılır; cehennem Suf Denizi, cennet Munia Kuşta.
+## İbadetler ve Dinî Uygulamalar
+: Masiqta = Sabiilikte vaftizden sonra ikinci önemli tören; ölünün ruhunun ışık âlemine yükselişi için yapılır.
+| Vaftiz çeşidi | Özelliği
+| Masbuta | Her pazar rahip gözetiminde vücudun tamamı suya daldırılır; ölüye temas, yalan gibi durumlarda gereklidir
+| Rişama | Abdest benzeri; din adamına gerek yoktur, her sabah yapılır
+| Taşama | Din adamına gerek yoktur; üç kez suya batıp çıkılır
+- Sabiiler inzivayı telkin etmez; ibadet ve ritüeller kurtuluşun aracıdır.
+- En temel ibadet vaftizdir; mutlaka akarsuda yapılır; vaftiz suyu Yardna; beyaz ayin kıyafeti Rasta. Çeşitleri: Masbuta (pazar, tam dalış), Rişama (abdest gibi, her sabah), Taşama (üç kez dalış).
+- Kuzeye dönülerek günde beş vakit (üçü gündüz, ikisi gece) dua edilir; güvercin ve koç kurban edilir; pazar mübarek gündür.
+- Rahiplik babadan oğula geçer: Aşganda, Tarmida, Ganzibra. Masiqta ruhun ışık âlemine yükselişi için yapılan ölü törenidir.
+## Kur'an'da ve İslam Kaynaklarında Sabiiler
+| Âlim | Görüşü
+| İbn Abbas | Hıristiyan mezhebidir; ancak kestikleri yenmez, kadınlarıyla evlenilmez
+| Ebû Hanîfe | Ehl-i kitaptandır ve Zebur okurlar; kestikleri yenir, kadınlarıyla evlenilir
+| Ebû Yûsuf ve İmam Muhammed (eş-Şeybânî) | Yıldızlara taptıkları için Ehl-i kitap sayılmazlar; kestikleri yenmez, kadınlarıyla evlenilmez
+| Evzâî ve İmam Mâlik | Müşrikler ve Hıristiyanlardan bir gruptur; kutsal kitapları yoktur
+| Ahmed b. Hanbel | Yahudilik veya Hıristiyanlığın bir mezhebi olabilir
+- Sabiiler Kur'an'da üç ayette geçer: Bakara 2/62, Mâide 5/69, Hac 22/17.
+- İlk dönem kaynaklara göre monoteisttiler; Me'mun sonrası kaynaklarda Güney Mezopotamya Sabiileri ile Harran'ın yıldızperest Sabiileri karıştırılmıştır. Kur'an'daki Sabiiler bugünkü Mandenlerle (Ginza'ya sahip topluluk) uyuşur.
+- Ebû Hanîfe: Ehl-i kitaptırlar, Zebur okurlar, kestikleri yenir, kadınlarıyla evlenilir. Ebû Yûsuf ve İmam Muhammed: yıldızlara taptıkları için Ehl-i kitap değildirler.
+- İbn Abbas: Hıristiyan mezhebi, ama kestikleri yenmez; Evzâî ve Mâlik: kitapları yoktur; Ahmed b. Hanbel: Yahudilik veya Hıristiyanlığın mezhebi olabilir.

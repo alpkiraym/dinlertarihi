@@ -1,0 +1,481 @@
+# El ile hazırlanmış sorular. Biçim: ? ünite | soru / + doğru / - çeldirici / = açıklama
+? 1 | "Milel ve nihal" ifadesinde "nihal" neyi anlatır?
++ Aynı dinin içindeki farklı düşünce şekillerini, mezhepleri
+- Bütün semâvî dinleri
+- İlkel kabile dinlerini
+- Dinlerin kutsal kitaplarını
+= Milel genel olarak dinleri, nihal ise aynı dinin içindeki farklı düşünce şekillerini (mezhepleri) ifade eder.
+? 1 | Türkiye'deki ilk dinler tarihi çalışması hangisidir?
++ Şemseddin Sâmi'nin Esâtîr'i (1878)
+- Ahmed Midhat Efendi'nin Târîh-i Edyân'ı
+- Hilmi Ömer'in Dinler Tarihi'si
+- Ömer Rıza Doğrul'un Yeryüzündeki Dinler'i
+= Türkiye'deki ilk dinler tarihi çalışması 1878'de yayımlanan Şemseddin Sâmi'nin Esâtîr'idir.
+? 1 | Dinin kaynağına dair görüşlerden hangisi doğru eşleştirilmiştir?
++ Animizm – Tylor
+- Totemizm – Max Müller
+- Mana – Spencer
+- İlkel monoteizm – Frazer
+= Animizm Tylor'a, büyü Frazer'e, atalara tapınma Spencer'a, mana Marett'e aittir; Schmidt ve Max Müller vahiy temelli görüşü (ilkel monoteizm) temsil eder.
+? 1 | Adı kurucusu tarafından konulup kutsal kitabında geçen tek din hangisidir?
++ İslam
+- Yahudilik
+- Hristiyanlık
+- Budizm
+= Adı Allah tarafından konulup Kur'an'da geçen tek din İslam'dır; öteki dinlerin adları sonradan verilmiştir.
+? 1 | Sakramental–profetik–mistik tasnifinde Budizm hangi gruptadır?
++ Mistik
+- Profetik
+- Sakramental
+- Millî
+= Bu tasnifte Budizm mistik; Yahudilik, İslam ve Konfüçyüsçülük profetik; çok tanrılı ve ilkel dinler ile halk Hinduizmi sakramentaldir.
+? 1 | İslam inancına Hristiyan kültüründen karışan haber ve hurafelere ne ad verilir?
++ Mesîhiyyât
+- İsrâiliyyât
+- Esâtîr
+- Nihal
+= Yahudi kültüründen karışanlara İsrâiliyyât, Hristiyan kültüründen karışanlara Mesîhiyyât denir.
+? 2 | Hint dinlerinin ortak özelliklerinden biri değildir?
++ Yaratıcı tek Tanrı'ya ve kıyamete iman
+- Maya / avidyâ inancı
+- Samsara ve karma inancı
+- Mokşa / nirvana inancı
+= Hint dinlerinin ortak özellikleri maya/avidyâ, samsara/karma ve mokşa/nirvana inançlarıdır.
+? 2 | Hinduizm'de koruyucu tanrı hangisidir?
++ Vişnu
+- Brahma
+- Şiva
+- Kali
+= Trimurti: Brahma yaratıcı, Vişnu koruyucu, Şiva yıkıcıdır; Vişnu'nun yeryüzüne inişine avatara denir.
+? 2 | Dört Veda'dan tanrılara övgüleri içeren en eskisi hangisidir?
++ Rig Veda
+- Yajur Veda
+- Sama Veda
+- Atharva Veda
+= Rig Veda tanrılara övgüleri içerir ve en eskisidir; Atharva Veda dua, büyü ve tılsım içerir ve en son derlenendir.
+? 2 | Kast sisteminde Brahma'nın kollarından yaratıldığına inanılan sınıf hangisidir?
++ Kşatriyalar
+- Brahmanlar
+- Vaişyalar
+- Şudralar
+= Brahmanlar baştan, Kşatriyalar (yönetici ve savaşçı) kollardan, Vaişyalar göbekten, Şudralar ayaklardan yaratılmıştır.
+? 2 | Hinduizm'de vahyedilen (işitilen) metinlere ne denir?
++ Sruti
+- Smriti
+- Puja
+- Samskara
+= Vahyedilen metinlere sruti, akledilen (anımsanan) metinlere smriti denir.
+? 3 | Budizm'de dharmanın üç özelliği hangi seçenekte doğru verilmiştir?
++ Anicca, dukkha, anatman
+- Ahimsa, satya, asteya
+- Dharma, artha, kâma
+- Brahma, Vişnu, Şiva
+= Dharmanın üç özelliği geçicilik (anicca), acı (dukkha) ve ruhun yokluğu (anatman)'dır.
+? 3 | Pali Kanon'un (Tripitaka) Buddha'nın vaazlarını içeren ve en önemli sayılan bölümü hangisidir?
++ Sutta Pitaka
+- Vinaya Pitaka
+- Abhidhamma Pitaka
+- Mahabharata
+= Vinaya manastır kurallarını, Sutta Buddha'nın vaazlarını, Abhidhamma felsefi açıklamaları içerir.
+? 3 | Mahayana Budizmi'nin ideal kişisi kimdir?
++ Bodhisattva
+- Arhat
+- Brahman
+- Tirthankara
+= Hinayana'nın ideal kişisi arhat, Mahayana'nınki bodhisattvadır.
+? 3 | Buddha'nın aydınlandığı yer olarak kutsal sayılan mekân hangisidir?
++ Bodhgaya
+- Lumbini
+- Sarnath
+- Kuşinara
+= Lumbini doğum, Bodhgaya aydınlanma, Sarnath ilk vaaz, Kuşinara ölüm yeridir.
+? 3 | Budizm'in en önemli bayramı hangisidir?
++ Vesak
+- Divali
+- Vaisakhi
+- Nevruz
+= Vesak, Buddha'nın doğumu, aydınlanması ve ölümünün anıldığı, mayıs dolunayında kutlanan bayramdır.
+? 4 | Konfüçyüs'ün ideal insan tipine ne ad verilir?
++ Chün-tzu
+- Jen
+- Wu wei
+- Kami
+= Konfüçyüs'ün ideal insanı Chün-tzu'dur; ahlakın temeli ise Jen (iyilikseverlik)'dir.
+? 4 | Taoizm'in temel ilkesi olan "iş yapmamak" ne olarak adlandırılır?
++ Wu wei
+- Jen
+- Li
+- Harai
+= Taoizm'in temel ilkesi wu wei (iş yapmamak)'dir.
+? 4 | Şintoizm'in kutsal metinleri hangileridir?
++ Kojiki ve Nihongi
+- Tao-Te-King ve Tao Tsang
+- Lun Yü ve Meng-Tzu
+- Avesta ve Zend
+= Şintoizm'in kutsal metinleri Kojiki ve Nihongi'dir.
+? 4 | Taoizm'in kurucusu kabul edilen kişi kimdir?
++ Lao-Tse
+- Konfüçyüs
+- Meng-Tzu
+- Chuang-Tzu
+= Taoizm'in kurucusu "İhtiyar Bilge" anlamına gelen Lao-Tse'dir (gerçek adı Li-Tan).
+? 4 | Şintoizm'de en ünlü kami hangisidir?
++ Güneş tanrıçası Amaterasu
+- Kvan-Ti
+- Shang-ti
+- Ahura Mazda
+= En ünlü kami güneş tanrıçası Amaterasu'dur; en ünlü mabet Ise'deki Amaterasu jinja'dır.
+? 5 | Caynizm'in kurucusu Vardhamana'nın aldığı unvanlardan biri hangisidir?
++ Mahavira
+- Buddha
+- Guru
+- Bodhisattva
+= Vardhamana aydınlanınca Jina (muzaffer) ve Mahavira (büyük kahraman) unvanlarını almıştır.
+? 5 | Sihizm'in kutsal kitabı hangisidir?
++ Adi Granth (Guru Granth Sahib)
+- Tripitaka
+- Bhagavad Gita
+- Tao-Te-King
+= Sihizm'in kutsal kitabı 1604'te 5. Guru Arjun'un derlediği Adi Granth'tır.
+? 5 | Khalsa'yı kuran Sih gurusu kimdir?
++ Guru Gobind Singh
+- Guru Nanak
+- Guru Arjun
+- Kabir
+= X. Guru Gobind Singh Khalsa'yı kurmuş ve kendisinden sonra gurunun kutsal kitap olduğunu ilan etmiştir.
+? 5 | Sihlerin en kutsal mekânı neresidir?
++ Amritsar'daki Altın Tapınak (Har Mandir)
+- Bodhgaya
+- Benares
+- Lumbini
+= En kutsal Sih mekânı Amritsar'daki Altın Tapınak'tır; Sih mabedine Gurdwara denir.
+? 5 | Caynizm'deki beş kuraldan "şiddetsizlik, canlıya zarar vermeme" ilkesi hangisidir?
++ Ahimsa
+- Satya
+- Asteya
+- Aparigraha
+= Beş kural: ahimsa (şiddetsizlik), satya (doğruluk), asteya (çalmama), brahmacarya (iffet), aparigraha (mülk edinmeme).
+? 6 | Mecûsîlik Kur'an'da hangi ayette ismen geçer?
++ Hac 22/17
+- Bakara 2/62
+- Mâide 5/69
+- Âl-i İmrân 3/19
+= Mecûsîler Kur'an'da yalnızca Hac 22/17'de ismen anılır.
+? 6 | Avesta'nın Zerdüşt'e atfedilen ilahilerini içeren kısım hangisidir?
++ Gathalar (Yesna içinde)
+- Vendidad
+- Yeşt
+- Bundahişn
+= Gathalar Yesna bölümünün içindeki ve Zerdüşt'e atfedilen ilahilerdir; Vendidad yasa kitabıdır.
+? 6 | Zerdüştlükte ruhun yargılandığı köprü hangisidir?
++ Çinvat Köprüsü
+- Sırat Köprüsü
+- Abatur Köprüsü
+- Dakhma Köprüsü
+= Ruh dördüncü gün Çinvat Köprüsü'nde Mitra, Sraoşa ve Raşnu tarafından yargılanır.
+? 6 | Mecûsîlerin cesetleri kuşlara bıraktıkları yapı hangisidir?
++ Dakhma (Sessizlik Kulesi)
+- Ateşgede
+- Agyari
+- Stupa
+= Ceset kirli sayıldığı için toprağa, suya, ateşe verilmez; Dakhma'da kuşlara bırakılır.
+? 6 | Maniheizm hangi Türk devletinin resmî dini olmuştur?
++ Uygurlar (762, Bögü Han)
+- Göktürkler
+- Hazarlar
+- Hunlar
+= Maniheizm 762'de Bögü Han döneminde Uygurların devlet dini olmuştur.
+? 7 | Türklerin Müslüman olmadan önceki dönemde dinin merkezinde yer alan inanç hangisidir?
++ Gök Tanrı inancı
+- Ateş kültü
+- Totemizm
+- Budizm
+= Hun, Göktürk ve Uygur devletlerinde dinin merkezi Gök Tanrı inancıydı.
+? 7 | Hazar Türklerinin bir kısmının VIII. yüzyılda benimsediği din hangisidir?
++ Yahudilik (Karailik)
+- Hristiyanlık
+- Maniheizm
+- Budizm
+= Hazar Türklerinin bir kısmı VIII. yüzyılda Yahudiliğe girip Karailiği benimsemiştir.
+? 7 | Eski Türklerde cenaze törenine ne ad verilir?
++ Yuğ
+- Toy
+- Saçı
+- Kut
+= Cenaze törenine yuğ denir; yuğçı ölenin hikâyesini anlatır, sığıtçı ağlar.
+? 7 | Ata tasvirlerine Altaylılar ne ad verir?
++ Töz
+- Tangara
+- Kam
+- Albastı
+= Ata tasvirlerine Altaylılar töz, Yakutlar tangara der.
+? 8 | Yahudi kelimesi aslen kimin adından gelir?
++ Hz. Yakup'un dördüncü oğlu Yehuda'nın
+- Hz. İbrahim'in babası Terah'ın
+- Hz. Musa'nın kardeşi Harun'un
+- Hz. Süleyman'ın oğlu Rehavam'ın
+= Yahudi kelimesi Yakup'un dördüncü oğlu Yehuda'nın ("Tanrı'ya teşekkür") adından gelir.
+? 8 | Yahudiliği öteki dinlerden ayıran en temel özellik nedir?
++ Kutsal toprak anlayışı
+- Teslis inancı
+- Ruhban sınıfı
+- Reenkarnasyon inancı
+= Yahudiliği diğer dinlerden farklılaştıran en temel özellik kutsal toprak (Arz-ı Mev'ud) anlayışıdır.
+? 8 | Yahudilerin 1967'de Kudüs'e hâkim oldukları hâlde mabedi yeniden inşa etmemelerinin en önemli sebebi nedir?
++ Yahudiliğin Mesihçi karakteri
+- Tevrat'ın mabet yapımını yasaklaması
+- Mabedin yerinin bilinmemesi
+- Reformist Yahudilerin karşı çıkması
+= İki sebep vardır: Müslümanların tepkisi ve en önemlisi Yahudiliğin Mesihçi karakteri (mabedi Mesih yeniden kuracaktır).
+? 8 | Yahudi sözlü geleneğini (Mişna) MS III. yüzyıl başında derleyip yazıya geçiren kimdir?
++ Yehuda ha-Nasi
+- Musa b. Meymun
+- Ezra
+- Anan ben David
+= Sözlü gelenek III. yüzyılın başlarında Yehuda ha-Nasi tarafından derlenip yazıya geçirilmiştir.
+? 8 | Yahudilerin iman esaslarını 13 madde hâlinde belirleyen kimdir?
++ Musa b. Meymun (Maimonides)
+- Yehuda ha-Nasi
+- Theodor Herzl
+- Moses Mendelssohn
+= Musa b. Meymun (1135-1204) İslam'daki inanç sisteminden yararlanarak 13 iman esasını belirlemiştir.
+? 8 | Talmud'un dinî kural ve kanunları içeren kısmına ne ad verilir?
++ Halaka
+- Aggada
+- Gemara
+- Ketuvim
+= Talmud iki kısımdır: Halaka (din hukuku) ve Aggada (kıssalar, teoloji, ahlak, tasavvuf).
+? 8 | Yahudi inancında peygamberlerin sonuncusu kimdir?
++ Malaki
+- Ezra
+- Yeşu
+- Hz. Yahya
+= Yahudilikte peygamberlerin ilki Hz. İbrahim, sonuncusu MÖ V. yüzyılda yaşamış Malaki'dir.
+? 9 | Yahudi takviminin en kutsal günü ve 25 saatlik orucun tutulduğu bayram hangisidir?
++ Yom Kipur
+- Roş Haşana
+- Pesah
+- Hanuka
+= Yom Kipur kefaret günüdür; Tişri ayının 10. günü 25 saat oruç tutulur.
+? 9 | Yahudilikte sinagogda Tevrat tomarlarının bulunduğu kutsal dolaba ne denir?
++ Aron ha-Kodeş
+- Ner Tamid
+- Teva
+- Mikve
+= Aron ha-Kodeş kutsal dolap, Ner Tamid devamlı yanan ışık, Teva Tevrat'ın okunduğu kürsüdür.
+? 9 | Yalnız yazılı Tevrat'ı kabul eden, ahireti ve melekleri reddeden ilk dönem Yahudi mezhebi hangisidir?
++ Sadukiler
+- Ferisiler
+- Esseniler
+- Hasidiler
+= Sadukiler Tevrat'ın lafzi anlamını esas alır; diriliş, ahiret ve melekleri reddeder; MS 70'te tarihten silinmişlerdir.
+? 9 | Ferisiliğin günümüzdeki devamı hangi Yahudi mezhebidir?
++ Ortodoks Yahudilik
+- Reformist Yahudilik
+- Karailik
+- Samirilik
+= Ferisilik → Rabbanilik → Ortodoks Yahudilik şeklinde devam etmiştir.
+? 9 | Talmud'u reddeden, adı "okuyan" anlamına gelen ve hâkim mensupları Türkler olan mezhep hangisidir?
++ Karailik
+- Hasidizm
+- Sadukilik
+- Muhafazakâr Yahudilik
+= Karailik VIII. yüzyılda Irak'ta Anan ben David ile doğmuş, Talmud'u reddetmiştir.
+? 9 | Siyonizm'in programını açıklayan I. Siyonist Kongresi hangi yıl toplanmıştır?
++ 1897
+- 1882
+- 1917
+- 1948
+= I. Siyonist Kongresi 1897'de toplanmış, Theodor Herzl başkan seçilmiştir.
+? 10 | Hıristiyanlıkta tevhidi teslise çeviren ve sünneti kaldıran kişi kimdir?
++ Pavlus
+- Petrus
+- Yuhanna
+- Arius
+= Pavlus İsa'nın ve Ruhu'l-Kudüs'ün Tanrı olduğu inancını yerleştirmeye çalışmış, sünneti ve domuz eti yasağını kaldırmıştır.
+? 10 | Arius'un görüşünü reddeden ve Baba ile Oğul'un aynı özden olduğunu kabul eden konsil hangisidir?
++ İznik (325)
+- İstanbul (381)
+- Efes (431)
+- Kadıköy (451)
+= İznik Konsili'nde (325) Arius aforoz edilmiş, Baba ile Oğul'un aynı özden olduğu kabul edilmiştir.
+? 10 | Sinoptik İnciller hangileridir?
++ Matta, Markos, Luka
+- Matta, Luka, Yuhanna
+- Markos, Yuhanna, Tomas
+- Luka, Yuhanna, Barnaba
+= İçerik bakımından birbirine benzeyen Matta, Markos ve Luka İncillerine sinoptik İnciller denir.
+? 10 | Protestanların kabul ettiği sakramentler hangileridir?
++ Vaftiz ve evharistiya
+- Vaftiz ve günah itirafı
+- Evlilik ve ruhbanlık
+- Yedi sakramentin hepsi
+= Ortodoks ve Katolikler yedi sakramenti, Protestanlar yalnız vaftiz ve evharistiyayı kabul eder.
+? 10 | Ortodoks ile Katolikler arasındaki en önemli fark nedir?
++ Kutsal Ruh'un Oğul'dan da gelip gelmediği
+- Teslise inanıp inanmamaları
+- Vaftizi kabul edip etmemeleri
+- İncilleri kabul edip etmemeleri
+= Katoliklere göre Kutsal Ruh Baba'dan ve Oğul'dan, Ortodokslara göre yalnız Baba'dan gelir.
+? 10 | Reformu başlatan olay hangisidir?
++ Luther'in 95 maddelik tezini 1517'de Wittenberg kilisesine asması
+- Konstantin'in Milano Fermanı
+- 1054'teki büyük bölünme
+- I. Vatikan Konsili
+= Reform, Martin Luther'in endüljansı eleştiren 95 tezini 1517'de Wittenberg kilisesine asmasıyla başlamıştır.
+? 11 | Sabiilerin en önemli kutsal metni hangisidir?
++ Ginza
+- Qolasta
+- Draşia d Yahya
+- Avesta
+= Ginza ("hazine", "Âdem'in Kitabı") Sabii geleneğinin en önemli metnidir; Sağ ve Sol Ginza diye ikiye ayrılır.
+? 11 | Sabiilerin en büyük önder ve "ışık peygamberi" saydıkları kimdir?
++ Hz. Yahya
+- Hz. İsa
+- Hz. İbrahim
+- Hz. Musa
+= Sabiiler Hz. Yahya'yı en büyük önder kabul eder; İbrahim, Musa ve İsa'yı sahte peygamber sayarlar.
+? 11 | Sabiiliğin en temel ibadeti hangisidir?
++ Akarsuda yapılan vaftiz
+- Ateş başında dua
+- Hayvan kurbanı
+- Hac
+= Sabiiliğin en temel ibadet formu vaftizdir ve mutlaka akarsuda yapılır.
+? 11 | Ebû Hanîfe'ye göre Sabiilerin durumu nedir?
++ Ehl-i kitaptırlar; kestikleri yenir, kadınlarıyla evlenilir
+- Müşriktirler; kestikleri yenmez
+- Hıristiyan mezhebidirler ama kestikleri yenmez
+- Kutsal kitapları yoktur
+= Ebû Hanîfe'ye göre Sabiiler Zebur okuyan Ehl-i kitaptır; Ebû Yûsuf ve İmam Muhammed ise yıldızlara taptıkları için Ehl-i kitap saymaz.
+? 11 | Sabii teolojisinde dünyayı yaratan aracı tanrı (demiurg) kimdir?
++ Ptahil
+- Abatur
+- Manda d Hiia
+- Malka d Hşuka
+= Dünyayı ışık âleminden gelip karanlığa düşen aracı tanrı Ptahil yaratmıştır.
+? 12 | İslâm'ın özelliklerinden hangisi Hıristiyanlıktaki asli günah inancına karşıdır?
++ Bütün insanları doğuştan günahsız kabul etmesi
+- Evrensel bir din olması
+- Akla ve ilme değer vermesi
+- Barış dini olması
+= İslâm bütün insanları doğuştan günahsız kabul eder; kimsenin davranışının bedeli bir başkasına yüklenmez.
+? 12 | İmanı "kalbin tasdiki ve dilin ikrarı" diye tanımlayan âlim kimdir?
++ Ebû Hanîfe
+- Eş'arî
+- Kerrâmiye
+- Ahmed b. Hanbel
+= Eş'arî ve Mâtürîdîlere göre iman kalbin tasdiki, Mürcie ve Kerrâmiye'ye göre dilin ikrarı, Ebû Hanîfe'ye göre tasdik ve ikrardır.
+? 12 | Hıristiyanlardaki teslis inancı hangi şirk çeşidine örnek verilir?
++ Şirk-i teb'îz
+- Şirk-i istiklâl
+- Şirk-i takrîb
+- Şirk-i esbâb
+= Şirk-i istiklâl iki tanrı (Zerdüştîler), şirk-i teb'îz üç tanrı (teslis) kabul etmektir.
+? 12 | Kalben bilip dille ikrar etmemeye hangi küfür denir?
++ Küfr-i cühûdî
+- Küfr-i inâdî
+- Küfr-i nifâkî
+- Küfr-i cehlî
+= Küfr-i cühûdî kalben bilip dille ikrar etmemektir; örneği Şeytan'dır.
+? 12 | Kur'an'a göre Hz. Âdem'e verilen sahife sayısı kaçtır?
++ 10
+- 50
+- 30
+- 20
+= Sahifeler: Âdem'e 10, Şit'e 50, İdris'e 30, İbrahim'e 10.
+? 13 | Misyonerlikte Hıristiyanlığı yayılacağı ülkenin kültürüne uydurma yöntemine ne denir?
++ İnkültürasyon
+- Şahadet
+- Diyalog
+- Ekümenizm
+= İnkültürasyon inanç-kültür diyaloğu ve uzlaşmasıdır; sistemli olarak ilk defa II. Vatikan Konsili'nde gündeme gelmiştir.
+? 13 | Yehova Şahitliğinin kurucusu kimdir?
++ Charles Taze Russell
+- Joseph Smith
+- Brigham Young
+- John Wesley
+= Yehova Şahitliğini 1874'te ABD'de Charles Taze Russell kurmuştur.
+? 13 | Yehova Şahitlerine göre gökteki cennete alınıp İsa ile hüküm sürecek kişi sayısı kaçtır?
++ 144 bin
+- 12 bin
+- 70 bin
+- 1 milyon
+= Kıyametten sonra 144 bin Yehova Şahidi gökteki cennete alınıp İsa ile dünyayı yönetecektir.
+? 13 | Mormonlara göre Hz. İsa'nın tekrar geleceği ve yeni Kudüs'ün kurulacağı yer neresidir?
++ Amerika
+- Filistin
+- Roma
+- Hindistan
+= Mormonlara göre İsa Amerika'ya gelecek, yeni Kudüs Amerika'da kurulacaktır.
+? 13 | Toplu evlilik törenleriyle tanınan ve bütün dinleri birleştirme iddiasındaki hareket hangisidir?
++ Moonculuk
+- Mormonluk
+- Adventizm
+- Yehova Şahitliği
+= Sun Myung Moon'un 1954'te kurduğu Moonculuk "Birleşik Kilise" adını almış, "kutsama" denilen toplu evlilikler yapar.
+? 13 | Vaftizi yalnızca yetişkinlere uygulayan ve ilk Protestan misyonerliğini başlatan grup hangisidir?
++ Baptistler
+- Presbiteryenler
+- Adventistler
+- Mesih İnanlıları
+= Baptistler XVII. yüzyılda Hollanda'da ortaya çıkmış, vaftizi yalnız yetişkinlere uygulamışlardır.
+? 14 | Bâbîliğin kurucusu Mirza Ali Muhammed'in Kur'an'ı neshettiğini iddia ettiği eseri hangisidir?
++ el-Beyân
+- Kitâb-ı Akdes
+- Kitâbü'l-Îkan
+- Berâhîn-i Ahmediyye
+= Mirza Ali Muhammed el-Beyân'ın Kur'an'ı neshettiğini iddia etmiş; Bahâullah'ın Kitâb-ı Akdes'i ise hem Kur'an'ı hem el-Beyân'ı neshettiği iddia edilir.
+? 14 | Bahâîlikte kutsal sayılan sayı hangisidir?
++ 19
+- 7
+- 12
+- 40
+= Bahâîlikte 19 sayısı kutsaldır; yıl 19 ay, her ay 19 gündür.
+? 14 | Bahâîliğin bugünkü idari merkezi neresidir?
++ Hayfa'daki Umumi Adalet Evi
+- Şiraz'daki Bâb'ın evi
+- Edirne
+- Tahran
+= Şevki Efendi'nin çocuğu olmadığı için Bahâîlik Hayfa'daki Umumi Adalet Evi tarafından yönetilmektedir.
+? 14 | Kâdıyânîlik hangi ülkede parlamento kararıyla "İslâm dışı azınlık" sayılmıştır?
++ Pakistan
+- Hindistan
+- İran
+- Bangladeş
+= Pakistan parlamentosu 7 Eylül 1974'te Kâdıyânîliğin her iki kolunu İslâm dışı azınlık saymıştır.
+? 14 | Mirza Gulâm Ahmed'in cihad hakkındaki görüşü nedir?
++ Kılıçla cihad devri geçmiştir; cihad kalem ve dua ile yapılmalıdır
+- Cihad yalnız savunma için farzdır
+- Cihad sadece Hindulara karşı yapılır
+- Cihad Mehdî gelince başlayacaktır
+= Kâdıyânîlere göre kılıçla cihad devri geçmiştir; bu tutum İngilizlerin işine yaramıştır.
+? 15 | Zihinde Tanrı fikrine hiç sahip olmamak şeklindeki ateizme ne denir?
++ Mutlak (negatif) ateizm
+- Teorik ateizm
+- Pratik ateizm
+- İdeolojik ateizm
+= Mutlak ateizme göre insan doğuştan Tanrı kavramına sahip değildir; D'Holbach ve Bradlaugh temsilcileridir.
+? 15 | "Sanki Tanrı yokmuş gibi yaşamak" şeklinde tanımlanan ateizm çeşidi hangisidir?
++ Pratik ateizm
+- Mutlak ateizm
+- Teorik ateizm
+- İlgisizlerin ateizmi
+= Pratik ateizmde kişi davranış ve hayat tarzıyla Tanrısız bir hayat kurmak ister.
+? 15 | Modern satanizmi şekillendiren "Şeytan'ın Kilisesi"ni kuran kimdir?
++ Anton Szandor LaVey
+- Charles Taze Russell
+- L. Ron Hubbard
+- Baron D'Holbach
+= Modern satanizm ABD'li Anton Szandor LaVey'in kurduğu Şeytan'ın Kilisesi ile şekillenmiştir.
+? 15 | Satanizmin geleneksel düşmanı olarak gördüğü din hangisidir?
++ Hıristiyanlık
+- Yahudilik
+- İslâm
+- Budizm
+= Satanizm Hıristiyanlığın katı baskısına karşı ortaya çıkmış bir protesto hareketidir.
+? 15 | Black Mass aslında neyin adıdır?
++ Roma Katolik Kilisesi'nde ölülerin hatırasına düzenlenen ayinin
+- Protestanların pazar ayininin
+- Yahudilerin Yom Kipur duasının
+- Ortodoksların Paskalya gecesi ayininin
+= Black Mass aslında Katolik kilisesinde ölüler için yapılan ayindir; satanistler onu alaycı biçimde taklit eder.

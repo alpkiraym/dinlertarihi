@@ -1,0 +1,71 @@
+# Geçmiş sınav soruları. Soru metinleri kaynakta yok; sorular cevaplardan kuruldu.
+[Geçmiş sınav soruları]
+? Diğer dinleri bilmenin din hizmetleri açısından faydalarını yazınız.
+> 1: Diğer Dinleri Öğrenmenin Önemi
+= Genel kültürü artırır; kendi dinimizin değerini takdir edebiliriz.
+= Diğer din mensuplarıyla sağlıklı iletişim kurmaya ve diyalog geliştirmeye yardımcı olur.
+= Misyonerlik faaliyetlerini tanımayı, propagandalarına cevap vermeyi ve tedbir almayı kolaylaştırır.
+= İslam'ı diğer din mensuplarına daha iyi anlatmayı ve diğer dinlerden farkını ortaya koymayı sağlar.
+= İslam'a karışmış hurafeleri (İsrâiliyyât ve Mesîhiyyât) tanıyıp tespit etmeyi sağlar.
+= Din konusundaki eksiklik ve yanlışları tanımayı sağlar.
+= İslam'ı günümüz şartlarında daha iyi yorumlamaya yardımcı olur.
+= Din hizmetlerini daha verimli hâle getirir.
+? Milel ve nihal türünde eser yazan müellifleri ve eserlerini yazınız.
+> 1: Milel ve Nihal
+= İbn Hazm: Kitâbü'l-Fasl (Fisal) fi'l-milel ve'l-ehvâ ve'n-nihal.
+= Sâid el-Endelüsî: Makâlâtü ehli'l-milel ve'n-nihal.
+= Şehristânî: el-Milel ve'n-nihal (türünün en önemli eserlerinden).
+= Fahreddin er-Râzî'ye nispet edilen, Zeydî imamı Ahmed b. Yahyâ b. Murtazâ'nın, Şehfur b. Tâhir el-İsferâyînî'nin ve Bâkıllânî'nin el-Milel ve'n-nihal adlı eserleri.
+? Hint dinlerinin ortak özelliklerini yazınız.
+> 2: Hint Dinlerinin Ortak Özellikleri
+= Maya veya avidyâ inancı: bireyin gerçeği kavrayıp kurtuluşa ermesini engelleyen yanılgı.
+= Samsara ve karma inancı: doğum-ölüm-yeniden doğuş döngüsü ve ruhun bu döngüdeki hareketini düzenleyen prensip.
+= Mokşa veya nirvana inancı: doğum-ölüm girdabından kurtulup mutlak aydınlanmaya kavuşma; bu hayatta tecrübe edilir (jivanmukti).
+? Hinduizm'deki kast sistemini açıklayınız.
+> 2: Kast Sistemi
+= Brahmanlar: din adamları (Brahma'nın başından).
+= Kşatriyalar: yönetici ve savaşçılar (kollarından).
+= Vaişyalar: tüccar, esnaf ve çiftçiler (göbeğinden).
+= Şudralar: hizmetçiler (ayaklarından).
+= İlk üç kast "iki defa doğanlar"dır; kast dışındakilere Parya (dokunulmazlar) denir; kastlar arası geçiş ancak bir sonraki doğuşta mümkündür.
+? Yahudiliğin On Emri'ni yazınız.
+> 8: Yahudiliğin Tarihi
+= 1. Benden başka tanrın olmayacak.
+= 2. Kendin için yontma put yapmayacaksın.
+= 3. Tanrı'nın adını boş yere ağzına almayacaksın.
+= 4. Cumartesi gününü (Şabat) kutsal bileceksin.
+= 5. Babana ve anana hürmet edeceksin.
+= 6. Öldürmeyeceksin.
+= 7. Zina yapmayacaksın.
+= 8. Çalmayacaksın.
+= 9. Komşuna karşı yalancı şahitlik yapmayacaksın.
+= 10. Komşunun evine, eşine ve hiçbir şeyine tamah etmeyeceksin.
+! On Emir Tevrat'ta Çıkış 20 ve Tesniye 5'te geçer.
+? Yahudiliğin temel özelliklerini yazınız.
+> 8: Yahudiliğin Temel Özellikleri
+= Seçilmişlik: Tanrı İsrailoğullarını kendisi için özel bir millet olarak seçmiştir.
+= Ahit: Tanrı ile yapılan sözleşme (İbrahim ile yapılıp İshak ve Yakup ile yenilenen ve Musa vasıtasıyla yapılan ahit).
+= Kutsal toprak (Arz-ı Mev'ud): Yahudilik Filistin topraklarıyla kimlikleşmiştir.
+= Mabet: Yahudilik mabet merkezli bir dindir.
+= Mesih inancı: Davud soyundan gelecek kurtarıcı beklentisi.
+? Yahudiliğin inanç esaslarını (Musa b. Meymun'un 13 maddesini) yazınız.
+> 8: Yahudiliğin İnanç Esasları
+= Tanrı her şeyi yarattı ve onlara hükmeder; Tanrı birdir; cisim değildir; ezelî ve ebedîdir; ibadet yalnız ona yapılır (1-5).
+= Peygamberlerin sözleri haktır; Musa'nın peygamberliği gerçektir ve o peygamberlerin en büyüğüdür (6-7).
+= Elimizdeki Tevrat Musa'ya verilenin aynısıdır ve değiştirilmeyecektir (8-9).
+= Tanrı insanın işlerini bilir, mükâfat ve ceza verir (10-11).
+= Mesih gelecektir (12); ölümden sonra dirilme gerçekleşecektir (13).
+? Ortodoks ve Katolik mezhepleri arasındaki farkları yazınız.
+> 10: Hıristiyan Mezhepleri
+= Kutsal Ruh: Ortodokslara göre yalnız Baba'dan, Katoliklere göre Baba'dan ve Oğul'dan gelir (en önemli fark).
+= Meryem: Ortodokslar Katoliklerin Meryem konusunda tek başlarına aldıkları kararları kabul etmez.
+= Günah itirafı: Ortodokslarda kilisenin ortasında, Katoliklerde gizli bölmede yapılır.
+= Pekiştirme: Ortodokslarda vaftizden hemen sonra, Katoliklerde yedi yaşından sonra yapılır.
+= Boşanma: Ortodokslarda meşru, Katoliklerde yasaktır.
+= Otorite: Ortodokslarda patriklikler ve ilk yedi konsil; Katoliklerde yanılmaz Papa ve 21 konsil.
+? Yeni Ahit'in bölümlerini yazınız.
+> 10: Kutsal Kitap: Eski Ahit ve Yeni Ahit
+= Dört İncil (Matta, Markos, Luka, Yuhanna).
+= Elçilerin İşleri (Resullerin İşleri).
+= 21 Mektup (13'ü Pavlus'a ait).
+= Esinleme (Vahiy kitabı; Yuhanna'ya atfedilir).

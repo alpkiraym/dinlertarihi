@@ -1,0 +1,25 @@
+{
+  "name": "Dinler Tarihi · Giray Akademi",
+  "short_name": "Dinler Tarihi",
+  "description": "Dünya dinleri, mezhepleri ve yeni dinî akımlar.",
+  "start_url": "/dinlertarihi/",
+  "scope": "/dinlertarihi/",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#1f5a45",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/dinlertarihi/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/dinlertarihi/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
